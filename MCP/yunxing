@@ -1,0 +1,4 @@
+cpolar start-all -config="O:\MyProject\MCP\cpolar.yml"
+
+
+start "Cpolar内网穿透" cmd /k "color 0E && title Cpolar Tunnel - zjl-mcp && cpolar http -region=cn -subdomain=zjl-mcp 8002" 

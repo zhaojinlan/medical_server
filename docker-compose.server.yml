@@ -1,0 +1,107 @@
+# ============================================================================
+# MCP服务端独立部署配置
+# 用途：知识图谱管理、文档处理、向量化、数据访问工具
+# 使用方式：docker-compose -f docker-compose.server.yml up -d
+# ============================================================================
+
+name: mcp-server
+
+services:
+  # ==========================================================================
+  # 数据库服务（可选：如果已有外部数据库，可以注释掉）
+  # ==========================================================================
+  
+  # Redis服务 - 向量存储
+  redis:
+    image: redis:8.2-alpine
+    container_name: mcp-redis
+    ports:
+      - "${REDIS_EXTERNAL_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    command: >
+      redis-server 
+      --appendonly yes
+      ${REDIS_PASSWORD:+--requirepass ${REDIS_PASSWORD}}
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ${REDIS_PASSWORD:+--pass ${REDIS_PASSWORD}} ping | grep PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - mcp-server-network
+    restart: unless-stopped
+
+  # RedisInsight - Redis可视化管理工具
+  redisinsight:
+    image: redis/redisinsight:latest
+    container_name: mcp-redisinsight
+    ports:
+      - "${REDISINSIGHT_PORT:-5540}:5540"
+    volumes:
+      - redisinsight_data:/data
+    depends_on:
+      - redis
+    networks:
+      - mcp-server-network
+    restart: unless-stopped
+
+  # Neo4j服务 - 知识图谱数据库
+  neo4j:
+    image: neo4j:5.23
+    container_name: mcp-neo4j
+    ports:
+      - "${NEO4J_HTTP_PORT:-7474}:7474"
+      - "${NEO4J_BOLT_PORT:-7687}:7687"
+    environment:
+      - NEO4J_AUTH=${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:-test1234}
+      - NEO4J_PLUGINS='["apoc"]'
+      - NEO4J_dbms_memory_pagecache_size=${NEO4J_MEMORY_PAGECACHE:-1G}
+      - NEO4J_dbms_memory_heap_initial__size=${NEO4J_MEMORY_HEAP_INITIAL:-1G}
+      - NEO4J_dbms_memory_heap_max__size=${NEO4J_MEMORY_HEAP_MAX:-2G}
+      - NEO4J_dbms_security_procedures_unrestricted=apoc.*
+      - NEO4J_dbms_security_procedures_allowlist=apoc.*
+      - NEO4J_ACCEPT_LICENSE_AGREEMENT=yes
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+      - neo4j_import:/var/lib/neo4j/import
+      - neo4j_plugins:/plugins
+    healthcheck:
+      test: ["CMD", "cypher-shell", "-u", "${NEO4J_USER:-neo4j}", "-p", "${NEO4J_PASSWORD:-test1234}", "RETURN 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+    networks:
+      - mcp-server-network
+    restart: unless-stopped
+ 
+
+# ==========================================================================
+# 数据卷定义
+# ==========================================================================
+volumes:
+  redis_data:
+    driver: local
+  redisinsight_data:
+    driver: local
+  neo4j_data:
+    driver: local
+  neo4j_logs:
+    driver: local
+  neo4j_import:
+    driver: local
+  neo4j_plugins:
+    driver: local
+  mcp_server_rapidocr_cache:
+    driver: local
+
+# ==========================================================================
+# 网络定义
+# ==========================================================================
+networks:
+  mcp-server-network:
+    driver: bridge
+    name: mcp-server-network
+

@@ -1,0 +1,84 @@
+{
+  "name": "medical-knowledge-management",
+  "version": "1.0.0",
+  "description": "医疗知识图谱管理系统 - 服务端前端",
+  "author": "医疗AI团队",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "concurrently \"npm run dev\" \"wait-on http://localhost:3001 && cross-env NODE_ENV=development electron .\"",
+    "build:backend": "cd .. && python build_backend.py",
+    "electron:build": "npm run build && electron-builder",
+    "electron:build:win": "npm run build:backend && npm run build && electron-builder --win --x64",
+    "electron:build:linux": "npm run build:backend && npm run build && electron-builder --linux",
+    "electron:build:mac": "npm run build:backend && npm run build && electron-builder --mac"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.0",
+    "axios": "^1.6.0",
+    "echarts": "^6.0.0",
+    "element-plus": "^2.5.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3",
+    "electron": "^28.1.0",
+    "electron-builder": "^24.9.1",
+    "vite": "^5.0.0",
+    "wait-on": "^7.2.0"
+  },
+  "build": {
+    "appId": "com.medical.knowledge.management",
+    "productName": "MedicalKnowledgeServer",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "extraFiles": [
+      {
+        "from": "../backend",
+        "to": "backend",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "../docker-compose.server.yml",
+        "to": "docker-compose.server.yml"
+      },
+      {
+        "from": "../server.env.example",
+        "to": "server.env.example"
+      }
+    ],
+    "win": {
+      "target": ["portable"],
+      "icon": "public/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "医疗知识图谱管理系统-服务端",
+      "artifactName": "MedicalKnowledgeServer-Setup-${version}.${ext}",
+      "unicode": true
+    },
+    "linux": {
+      "target": ["AppImage", "deb"],
+      "icon": "public/icon.png",
+      "category": "Medical"
+    },
+    "mac": {
+      "target": ["dmg", "zip"],
+      "icon": "public/icon.icns",
+      "category": "public.app-category.medical"
+    }
+  }
+}
+

@@ -1,0 +1,83 @@
+{
+  "坏死性软组织感染临床诊治急诊专家共识": {
+    "document_name": "坏死性软组织感染临床诊治急诊专家共识",
+    "created_at": "2025-11-16T17:35:10.273605",
+    "updated_at": "2025-11-16T17:35:10.273605",
+    "file_path": "O:\\medical_server\\Knowledges\\坏死性软组织感染临床诊治急诊专家共识",
+    "redis_indices": [
+      "kg_坏死性软组织感染临床诊治急诊专家共识"
+    ],
+    "neo4j_labels": [
+      "Disease",
+      "Treatment",
+      "RiskFactor",
+      "Pathogen",
+      "Symptom",
+      "Test"
+    ],
+    "entity_count": 91,
+    "relationship_count": 80,
+    "status": "active"
+  },
+  "支气管哮喘急性发作评估及处理中国专家共识": {
+    "document_name": "支气管哮喘急性发作评估及处理中国专家共识",
+    "created_at": "2025-11-16T17:35:10.307770",
+    "updated_at": "2025-11-16T17:35:10.307770",
+    "file_path": "O:\\medical_server\\Knowledges\\支气管哮喘急性发作评估及处理中国专家共识",
+    "redis_indices": [
+      "kg_支气管哮喘急性发作评估及处理中国专家共识"
+    ],
+    "neo4j_labels": [
+      "Disease",
+      "Treatment",
+      "DifferentialDiagnosis",
+      "Pathogen",
+      "Symptom",
+      "Test",
+      "RiskFactor"
+    ],
+    "entity_count": 119,
+    "relationship_count": 104,
+    "status": "active"
+  },
+  "急性心房颤动中国急诊管理指南（2024）": {
+    "document_name": "急性心房颤动中国急诊管理指南（2024）",
+    "created_at": "2025-11-16T17:35:10.297865",
+    "updated_at": "2025-11-16T17:35:10.297865",
+    "file_path": "O:\\medical_server\\Knowledges\\急性心房颤动中国急诊管理指南（2024）",
+    "redis_indices": [
+      "kg_急性心房颤动中国急诊管理指南（2024）"
+    ],
+    "neo4j_labels": [
+      "Disease",
+      "Treatment",
+      "DifferentialDiagnosis",
+      "RiskFactor",
+      "Symptom",
+      "Test"
+    ],
+    "entity_count": 232,
+    "relationship_count": 212,
+    "status": "active"
+  },
+  "急性心力衰竭中国急诊管理指南（2022）": {
+    "document_name": "急性心力衰竭中国急诊管理指南（2022）",
+    "created_at": "2025-11-16T17:35:10.285802",
+    "updated_at": "2025-11-16T17:35:10.285802",
+    "file_path": "O:\\medical_server\\Knowledges\\急性心力衰竭中国急诊管理指南（2022）",
+    "redis_indices": [
+      "kg_急性心力衰竭中国急诊管理指南（2022）"
+    ],
+    "neo4j_labels": [
+      "Disease",
+      "Treatment",
+      "DifferentialDiagnosis",
+      "Symptom",
+      "Test",
+      "RiskFactor"
+    ],
+    "entity_count": 268,
+    "relationship_count": 223,
+    "status": "active"
+  }
+}

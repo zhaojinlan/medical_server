@@ -1,0 +1,2621 @@
+{
+  "entities": [
+    {
+      "name": "心力衰竭",
+      "entity_type": "Disease",
+      "description": "heartfailure，HF简称心衰"
+    },
+    {
+      "name": "急性心力衰竭",
+      "entity_type": "Disease",
+      "description": "acute heart failure，AHF"
+    },
+    {
+      "name": "急性失代偿性心力衰竭",
+      "entity_type": "Disease",
+      "description": "acutedecompensatedheartfailure，ADHF"
+    },
+    {
+      "name": "呼吸困难",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "乏力",
+      "entity_type": "Symptom",
+      "description": "活动耐量受限"
+    },
+    {
+      "name": "外周水肿",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血浆利钠肽水平检测",
+      "entity_type": "Test",
+      "description": "检测血液中BNP或NT-proBNP的浓度，用于诊断急性心力衰竭。BNP>400pg/mL；NT-proBNP需参考年龄因素：50岁以下>450pg/mL、50~75岁>900pg/mL、75岁以上>1800pg/mL，肾功能不全时应>1200pg/mL。利钠肽水平升高提示心衰病情较重，短期与长期死亡风险均较高。"
+    },
+    {
+      "name": "肺淤血/肺水肿",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "体循环淤血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "低心排血量和组织器官低灌注",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "急性呼吸衰竭",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心源性休克",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "端坐呼吸",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "夜间阵发性呼吸困难",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "咳嗽并咯血痰或粉红色泡沫痰",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "发绀",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "肺部湿啰音伴或不伴哮鸣音",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "P2亢进",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "S3和/或S4奔马律",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "颈静脉充盈或怒张",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "外周水肿（双侧）",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "肝淤血（肿大伴压痛）",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "肝-颈静脉回流征",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "胃肠淤血（腹胀、纳差）",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "胸腔或腹腔积液",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "低血压",
+      "entity_type": "Symptom",
+      "description": "收缩压<90mmHg"
+    },
+    {
+      "name": "四肢皮肤湿冷",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "少尿",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "意识模糊",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "头晕",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血乳酸升高",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "肝功能异常",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血肌酐水平增长≥1倍或肾小球滤过率下降>50%",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "BNP检测",
+      "entity_type": "Test",
+      "description": "检测血液中B型钠尿肽（BNP）的浓度，用于诊断急性心力衰竭。正常值<100pg/mL，升高提示心衰。"
+    },
+    {
+      "name": "NT-proBNP检测",
+      "entity_type": "Test",
+      "description": "检测血液中N末端B型钠尿肽前体（NT-proBNP）的浓度，用于诊断急性心力衰竭。正常值参考年龄因素：50岁以下<450pg/mL、50~75岁<900pg/mL、75岁以上<1800pg/mL，肾功能不全时应<1200pg/mL。"
+    },
+    {
+      "name": "心肌肌钙蛋白I/T（cTnI/T）",
+      "entity_type": "Test",
+      "description": "检测血液中心肌肌钙蛋白I或T的浓度，用于诊断急性冠脉综合征和评估肺血栓栓塞危险分层。"
+    },
+    {
+      "name": "高敏心肌肌钙蛋白（hs-cTn）",
+      "entity_type": "Test",
+      "description": "检测血液中心肌细胞损伤标志物的浓度，用于早期、进展性心肌损伤及其严重程度评估。"
+    },
+    {
+      "name": "可溶性生长刺激表达基因2蛋白（sST2）",
+      "entity_type": "Test",
+      "description": "检测血液中sST2的浓度，用于预测急性心力衰竭患者的不良心血管事件发生风险。"
+    },
+    {
+      "name": "和肽素",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "糖类抗原125（CA125）",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "肺静脉淤血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "胸腔积液",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "间质性或肺泡性肺水肿",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心影增大",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "肺炎",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "气胸",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "肺部CT扫描",
+      "entity_type": "Test",
+      "description": "通过计算机断层扫描检查，可显示心肺影像学变化"
+    },
+    {
+      "name": "超声心动图",
+      "entity_type": "Test",
+      "description": "评估心脏形态、结构、运动与功能，尤其可清晰甄别收缩功能还是舒张功能异常"
+    },
+    {
+      "name": "肺部超声",
+      "entity_type": "Test",
+      "description": "发现肺淤血、间质水肿的征象（增多的B线，呈现肺'火箭征'），鉴别患者的呼吸困难是AHF或是非心源性原因"
+    },
+    {
+      "name": "动脉血气分析检测",
+      "entity_type": "Test",
+      "description": "诊断急性心力衰竭并发的呼吸衰竭有重要价值，并提供酸碱平衡失调等关键信息，判断病情严重程度、指导治疗"
+    },
+    {
+      "name": "全血细胞计数检测",
+      "entity_type": "Test",
+      "description": "检查结果或判断标准：全血细胞计数。"
+    },
+    {
+      "name": "血乳酸检测",
+      "entity_type": "Test",
+      "description": "高乳酸血症是急重症患者氧代谢障碍的结果，往往提示存在组织缺氧"
+    },
+    {
+      "name": "尿素氮（BUN）检测",
+      "entity_type": "Test",
+      "description": "检查结果或判断标准：尿素氮（BUN）。"
+    },
+    {
+      "name": "血肌酐（Scr）检测",
+      "entity_type": "Test",
+      "description": "检查结果或判断标准：血肌酐（Scr）。"
+    },
+    {
+      "name": "电解质",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "肝功能",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "血糖检测",
+      "entity_type": "Test",
+      "description": "检查结果或判断标准：血糖。"
+    },
+    {
+      "name": "D二聚体（D-dimer）",
+      "entity_type": "Test",
+      "description": "对疑似肺血栓栓塞的阴性排除价值较高"
+    },
+    {
+      "name": "降钙素原（PCT）",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "甲状腺功能",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "冠状动脉CT成像或造影",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "急性肾损伤（AKI）",
+      "entity_type": "Symptom",
+      "description": "发生率约为25%，是预后不良的危险因素"
+    },
+    {
+      "name": "半胱氨酸蛋白酶抑制剂C（Cystatin C）",
+      "entity_type": "Test",
+      "description": "不受年龄、性别、肌肉含量等因素的影响，能更好地反映肾小球滤过率以及敏感地反映早期肾损害"
+    },
+    {
+      "name": "中性粒细胞明胶酶相关脂质运载蛋白（NGAL）",
+      "entity_type": "Test",
+      "description": "是反映AKI的有价值的早期标记物"
+    },
+    {
+      "name": "肺淤血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "组织器官低灌注",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心源性诱因",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "非心源性诱因",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "血浆利钠肽水平升高",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心肌肌钙蛋白I/T检测",
+      "entity_type": "Test",
+      "description": "检测血清中肌钙蛋白I或T水平，用于排除急性冠脉综合征（ACS）等心脏疾病"
+    },
+    {
+      "name": "常规心电图检查",
+      "entity_type": "Test",
+      "description": "通过记录心脏的电信号变化来评估心脏功能和结构异常"
+    },
+    {
+      "name": "胸部X线检查",
+      "entity_type": "Test",
+      "description": "用于观察肺部情况，排除肺炎、肺水肿等疾病"
+    },
+    {
+      "name": "超声心动图检查",
+      "entity_type": "Test",
+      "description": "利用超声波技术观察心脏结构、运动与功能，明确心脏疾病类型及程度"
+    },
+    {
+      "name": "肺超声检查",
+      "entity_type": "Test",
+      "description": "用于诊断急性心力衰竭以及监测肺淤血/水肿情况，评价病情变化"
+    },
+    {
+      "name": "常规实验室检查",
+      "entity_type": "Test",
+      "description": "包括全血细胞计数、乳酸、电解质、肌酐、尿素氮、转氨酶、胆红素等检测项目，综合评估患者整体健康状况和病情严重程度"
+    },
+    {
+      "name": "sST2检测",
+      "entity_type": "Test",
+      "description": "检测血液中可溶性生长刺激表达基因2蛋白（sST2）水平，有助于评估不良预后风险"
+    },
+    {
+      "name": "PCT检测",
+      "entity_type": "Test",
+      "description": "检测血清降钙素原（PCT）水平，用于诊断细菌感染性疾病"
+    },
+    {
+      "name": "D-二聚体检测",
+      "entity_type": "Test",
+      "description": "检测血液中纤维蛋白溶解产物的含量，有助于排除肺栓塞等疾病"
+    },
+    {
+      "name": "T3、T4、TSH检测",
+      "entity_type": "Test",
+      "description": "用于评估甲状腺功能状态，排除甲状腺相关疾病对心力衰竭的影响"
+    },
+    {
+      "name": "冠状动脉造影",
+      "entity_type": "Test",
+      "description": "通过血管内成像技术观察冠状动脉情况，诊断急性冠脉综合征（ACS）等心脏疾病"
+    },
+    {
+      "name": "肺动脉CT成像",
+      "entity_type": "Test",
+      "description": "利用计算机断层扫描技术观察肺动脉结构和血流情况，用于诊断肺栓塞等疾病"
+    },
+    {
+      "name": "急性心肌梗死合并急性心力衰竭",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "Killip 分级",
+      "entity_type": "Test",
+      "description": "用于评估AMI患者的心功能状态，与近期病死率相关"
+    },
+    {
+      "name": "生物阻抗法",
+      "entity_type": "Test",
+      "description": "无创性血流动力学监测方法之一，安全方便，可获得部分心血管功能参数"
+    },
+    {
+      "name": "连续多普勒心输出量监测（USCOM）",
+      "entity_type": "Test",
+      "description": "无创性血流动力学监测方法之一，安全方便，可获得部分心血管功能参数"
+    },
+    {
+      "name": "中心静脉压（CVP）",
+      "entity_type": "Test",
+      "description": "上、下腔静脉进入右心房处的压力，评价心功能与血流动力学的主要指标之一。受总容量、胸腔内压、腹内压及血管张力等多因素影响"
+    },
+    {
+      "name": "动脉内血压监测检测",
+      "entity_type": "Test",
+      "description": "有创性血流动力学监测方法，可获得较为全面的血流动力学参数"
+    },
+    {
+      "name": "肺动脉导管（Swan-Ganz）",
+      "entity_type": "Test",
+      "description": "有创性血流动力学监测方法，可获得较为全面、准确的血流动力学参数，评价心脏前负荷与容量状况、肺水肿、心脏收缩功能等"
+    },
+    {
+      "name": "脉搏波指示连续心排量（PiCCO）",
+      "entity_type": "Test",
+      "description": "有创性血流动力学监测方法，可获得较为全面的血流动力学参数"
+    },
+    {
+      "name": "急性肺水肿",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "组织器官低灌注表现",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "端坐位",
+      "entity_type": "Treatment",
+      "description": "急性肺水肿患者通常取端坐位，两下肢下垂"
+    },
+    {
+      "name": "平卧位或休克卧位",
+      "entity_type": "Treatment",
+      "description": "若患者出现组织器官低灌注表现，应取平卧位或休克卧位，并注意保暖"
+    },
+    {
+      "name": "无创性多功能心电监测",
+      "entity_type": "Test",
+      "description": "常规氧疗方法包括：①鼻导管吸氧：是常用的给氧方法，适用于轻~中度缺氧者，氧流量从1~2L/min起始，根据动脉血气结果可增加到4~6L/min；②面罩吸氧：适用于伴呼吸性碱中毒的患者。"
+    },
+    {
+      "name": "鼻导管吸氧",
+      "entity_type": "Test",
+      "description": "常规氧疗方法包括：①鼻导管吸氧：是常用的给氧方法，适用于轻~中度缺氧者，氧流量从1~2L/min起始，根据动脉血气结果可增加到4~6L/min；②面罩吸氧：适用于伴呼吸性碱中毒的患者。"
+    },
+    {
+      "name": "面罩吸氧",
+      "entity_type": "Test",
+      "description": "常规氧疗方法包括：①鼻导管吸氧：是常用的给氧方法，适用于轻~中度缺氧者，氧流量从1~2L/min起始，根据动脉血气结果可增加到4~6L/min；②面罩吸氧：适用于伴呼吸性碱中毒的患者。"
+    },
+    {
+      "name": "无创正压通气",
+      "entity_type": "Test",
+      "description": "NIPPV治疗急性心源性肺水肿可改善氧合，减轻呼吸困难，缓解呼吸肌疲劳、降低呼吸功耗，降低插管率与早期病死率。NIPPV有两种方式包括持续气道正压（continuouspositiveairwaypressure,CPAP）和双水平气道正压（bi-levelpositiveairwaypressure,BiPAP），其中对于有二氧化碳潴留者，应首先考虑BiPAP模式。"
+    },
+    {
+      "name": "持续气道正压",
+      "entity_type": "Test",
+      "description": "NIPPV有两种方式包括持续气道正压（continuouspositiveairwaypressure,CPAP）和双水平气道正压（bi-levelpositiveairwaypressure,BiPAP），其中对于有二氧化碳潴留者，应首先考虑BiPAP模式。"
+    },
+    {
+      "name": "双水平气道正压",
+      "entity_type": "Test",
+      "description": "NIPPV有两种方式包括持续气道正压（continuouspositiveairwaypressure,CPAP）和双水平气道正压（bi-levelpositiveairwaypressure,BiPAP），其中对于有二氧化碳潴留者，应首先考虑BiPAP模式。"
+    },
+    {
+      "name": "经鼻高流量湿化氧疗",
+      "entity_type": "Test",
+      "description": "HFNC是指一种通过高流量鼻塞持续为患者提供可以调控并相对恒定吸氧浓度（21%~100%）、温度（31~37℃）和湿度的高流量（8~80L/min）空氧混合气体的治疗方式。"
+    },
+    {
+      "name": "气管插管",
+      "entity_type": "Test",
+      "description": "经积极治疗后病情仍继续恶化（意识障碍，呼吸节律异常，呼吸频率>35~40次/min或<6~8次/min，自主呼吸微弱或消失，PaCO2进行性升高或pH动态性下降者）、不能耐受NIPPV或是存在NIPPV治疗禁忌证者，应气管插管，行有创机械通气（invasivepositivepressureventilation，IPPV）。"
+    },
+    {
+      "name": "有创机械通气",
+      "entity_type": "Test",
+      "description": "经积极治疗后病情仍继续恶化（意识障碍，呼吸节律异常，呼吸频率>35~40次/min或<6~8次/min，自主呼吸微弱或消失，PaCO2进行性升高或pH动态性下降者）、不能耐受NIPPV或是存在NIPPV治疗禁忌证者，应气管插管，行有创机械通气（invasivepositivepressureventilation，IPPV）。"
+    },
+    {
+      "name": "VA-ECMO使用",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "Impella",
+      "entity_type": "Treatment",
+      "description": "一种左心室辅助装置"
+    },
+    {
+      "name": "TandemHeart",
+      "entity_type": "Treatment",
+      "description": "一种机械循环支持设备"
+    },
+    {
+      "name": "AMI合并AHF",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Myocardial Infarction with Heart Failure"
+    },
+    {
+      "name": "高血压急症所致的AHF",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "快速型心律失常或严重的缓慢型心律失常所致AHF",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性心脏机械并发症所致AHF",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性肺血栓栓塞合并AHF",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性严重感染的治疗",
+      "entity_type": "Treatment",
+      "description": "早期经验性、降阶梯式应用抗感染药物"
+    },
+    {
+      "name": "心包压塞",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "高血压",
+      "entity_type": "RiskFactor",
+      "description": "导致老年心衰的最主要危险因素。"
+    },
+    {
+      "name": "容量超负荷",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "利尿剂",
+      "entity_type": "Treatment",
+      "description": "治疗心衰的重要基石，通过增加尿量和减轻水肿有效治疗AHF"
+    },
+    {
+      "name": "血管扩张剂",
+      "entity_type": "Treatment",
+      "description": "降低静脉张力（优化前负荷）和动脉张力（降低后负荷），是治疗AHF的重要部分"
+    },
+    {
+      "name": "正性肌力药",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "袢利尿剂",
+      "entity_type": "Treatment",
+      "description": "用于治疗心力衰竭患者的液体积聚，可通过静脉注射或持续静脉滴注方式给药。"
+    },
+    {
+      "name": "呋塞米",
+      "entity_type": "Treatment",
+      "description": "一般首剂量为20~40mg"
+    },
+    {
+      "name": "布美他尼",
+      "entity_type": "Treatment",
+      "description": "1~2mg"
+    },
+    {
+      "name": "托拉塞米",
+      "entity_type": "Treatment",
+      "description": "10mg"
+    },
+    {
+      "name": "血管加压素受体拮抗剂",
+      "entity_type": "Treatment",
+      "description": "选择性阻断肾小管上的精氨酸血管加压素受体，具有排水不排钠的特点"
+    },
+    {
+      "name": "托伐普坦",
+      "entity_type": "Treatment",
+      "description": "短期应用可使容量负荷加重的患者呼吸困难和水肿明显减轻，临床状况明显好转，并使低钠血症患者的血钠正常化"
+    },
+    {
+      "name": "硝酸酯类",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "硝普钠",
+      "entity_type": "Treatment",
+      "description": "常用剂量3μg/(kg·min)，通常以0.5μg/(kg·min)开始，根据治疗反应以0.5μg/(kg·min)递增，逐渐调整，直至症状缓解、收缩压由原水平下降30mmHg或血压降至110mmHg左右为止。停药应逐渐减量，以免反跳。通常疗程不超过72h"
+    },
+    {
+      "name": "乌拉地尔",
+      "entity_type": "Treatment",
+      "description": "通常静脉注射12.5~25mg，如血压无明显降低可重复注射，然后以0.4~2mg/min静脉滴注维持，并根据血压调整"
+    },
+    {
+      "name": "重组人脑利钠肽",
+      "entity_type": "Treatment",
+      "description": "由于其强的扩血管作用，也归入血管扩张剂"
+    },
+    {
+      "name": "硝酸甘油",
+      "entity_type": "Treatment",
+      "description": "静脉给药，一般采用微量泵输注，从10~20µg/min开始，以后每5min递增5~10µg/min，直至心衰的症状缓解或收缩压降至110mmHg左右"
+    },
+    {
+      "name": "硝酸异山梨酯",
+      "entity_type": "Treatment",
+      "description": "静脉滴注剂量1mg/h，根据症状体征可以增加到不超过10mg/h。病情稳定后逐步减量至停用，突然终止用药可能会出现反跳现象"
+    },
+    {
+      "name": "硝酸酯类药物",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "急性冠脉综合征伴心衰",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "严重心动过缓（<40次/min）或心动过速（>120次/min）患者",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "急性左心衰",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "肾功能不全患者",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "重组人脑利钠肽（rh-BNP）",
+      "entity_type": "Treatment",
+      "description": "1.5~2µg/kg负荷剂量缓慢静脉注射，继以0.0075~0.01µg/(kg·min)持续静脉滴注，最大可调整至0.015~0.02µg/(kg·min)"
+    },
+    {
+      "name": "ARNI",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "沙库巴曲/缬沙坦",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "儿茶酚胺类",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "磷酸二酯酶抑制剂",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "钙增敏剂",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "洋地黄类药",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "多巴胺",
+      "entity_type": "Treatment",
+      "description": "剂量依赖性药物，小剂量时主要兴奋多巴胺受体，有轻度正性肌力和肾血管扩张作用，5~10µg/(kg·min)时主要兴奋β-受体，可增加心肌收缩力和心排血量，10~20µg/(kg·min)时α-受体激动效应占主导地位，使外周血管阻力增加"
+    },
+    {
+      "name": "多巴酚丁胺",
+      "entity_type": "Treatment",
+      "description": "主要通过激动β1受体发挥作用，具有很强的正性肌力效应，在增加心排血量的同时伴有左室充盈压的下降，且具有剂量依赖性"
+    },
+    {
+      "name": "低血压等组织灌注不足",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "β-受体阻滞剂",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "米力农",
+      "entity_type": "Treatment",
+      "description": "增加患者心脏指数的作用不具有剂量依赖性，但其肺血管扩张作用随剂量的增加而增强，首剂25~75µg/kg静脉注射（>10min），继以0.375~0.75µg/(kg·min)滴注"
+    },
+    {
+      "name": "奥普力农",
+      "entity_type": "Treatment",
+      "description": "在低剂量时，以肺血管扩张作用为主，随着剂量的增加，增加心排血量的作用更为突出并占主导地位，并且不明显增加心率和心肌耗氧量"
+    },
+    {
+      "name": "依诺昔酮",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "肥厚性梗阻型心肌病",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "钙增敏剂（左西孟旦）",
+      "entity_type": "Treatment",
+      "description": "与肌钙蛋白C结合，增加Tnc与Ca2+复合物的构象稳定性而不增加细胞内Ca2+浓度"
+    },
+    {
+      "name": "缺血性心肌病",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性冠脉综合征（ACS）",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性左心衰竭（ADHF）",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "毛花甙丙（西地兰）",
+      "entity_type": "Treatment",
+      "description": "0.2~0.4mg缓慢静注；必要时2~4h后再给0.2~0.4mg，24h总量不超过1.0~1.2mg"
+    },
+    {
+      "name": "地高辛",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "急性心肌梗死（AMI）",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "单纯性二尖瓣狭窄合并急性肺水肿",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "慢性肾脏病",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心房颤动（房颤）",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "维生素K拮抗剂（华法林）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "新型口服抗凝药（NOAC）",
+      "entity_type": "Treatment",
+      "description": "与华法林相比，NOAC将卒中/体循环栓塞风险降低了14%，大出血率降低了23%，颅内出血率降低了57%"
+    },
+    {
+      "name": "深静脉血栓（DVT）",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "肺动脉栓塞",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "HFrEF",
+      "entity_type": "Disease",
+      "description": "英文名：Heart Failure with Reduced Ejection Fraction，缩写：HFrEF"
+    },
+    {
+      "name": "冠状动脉疾病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "房颤",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性左心衰竭",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Left Heart Failure，缩写：AHF"
+    },
+    {
+      "name": "吗啡",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "急性失代偿心衰",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Decompensated Heart Failure，缩写：ADHF"
+    },
+    {
+      "name": "机械通气",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "慢性阻塞性肺疾病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "急性心肌梗死",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Myocardial Infarction，缩写：AMI"
+    },
+    {
+      "name": "心肌缺血",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "心动过速",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "急性房颤",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心衰相关不良事件",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血管紧张素-脑啡肽酶抑制剂",
+      "entity_type": "Treatment",
+      "description": "英文名：Angiotensin Receptor Neprilysin Inhibitor，缩写：ARNI"
+    },
+    {
+      "name": "依那普利",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "NT-proBNP",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "伊伐布雷定",
+      "entity_type": "Treatment",
+      "description": "英文名：Ivabradine"
+    },
+    {
+      "name": "If通道抑制剂",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "闪光现象",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心动过缓",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "茶碱类药物",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "支气管痉挛",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "心肌耗氧量增加",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "急性冠脉综合征",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Coronary Syndrome，缩写：ACS"
+    },
+    {
+      "name": "AHF",
+      "entity_type": "Disease",
+      "description": "急性心力衰竭，英文名：Acute Heart Failure"
+    },
+    {
+      "name": "ADHF",
+      "entity_type": "Disease",
+      "description": "急性失代偿性心力衰竭，英文名：Acute Decompensated Heart Failure"
+    },
+    {
+      "name": "慢性阻塞性肺疾病",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "持续低血压",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "意识障碍",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心肌缺血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "β受体阻滞剂",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "支气管痉挛",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "超滤治疗",
+      "entity_type": "Test",
+      "description": "清除血浆水分，用于AHF患者减轻容量负荷"
+    },
+    {
+      "name": "肾脏替代治疗",
+      "entity_type": "Test",
+      "description": "清除血浆水分，用于AHF患者减轻容量负荷"
+    },
+    {
+      "name": "高钾血症",
+      "entity_type": "Symptom",
+      "description": "K+≥6.5mmol/L"
+    },
+    {
+      "name": "严重酸中毒",
+      "entity_type": "Symptom",
+      "description": "pH7.1"
+    },
+    {
+      "name": "急性肾损伤",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "血管紧张素转化酶抑制剂（ACEI）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "血管紧张素受体拮抗剂（ARB）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "盐皮质激素受体拮抗剂（MRA）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "钠-葡萄糖协同转运蛋白2抑制剂（SGLT2）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "急性右心衰竭",
+      "entity_type": "Disease",
+      "description": "英文名：Acute right-sided heart failure，缩写：ARHF"
+    },
+    {
+      "name": "低心排血量",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "突发明显的对氧依赖",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "脱机失败",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "呼吸机依赖",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心、肺功能之间的失衡",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "慢性右心衰竭急性加重",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "左室功能不全引起的肺动脉高压",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "右室心肌梗死",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "心律失常性右室心肌病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "右心瓣膜病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "急性压力负荷过重",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "急性容量负荷过重",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "急性肺栓塞",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "急性肺动脉高压",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "急性三尖瓣返流",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "右心结构和（或）功能异常",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心内压增加的客观依据",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "右心室收缩功能不全",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "TAPSE＜16mm",
+      "entity_type": "Test",
+      "description": "通过超声心动图测量收缩期三尖瓣环位移，正常值≥16mm。"
+    },
+    {
+      "name": "2DRVFAC＜35%",
+      "entity_type": "Test",
+      "description": "二维右心室面积变化分数检测，正常值≥35%。"
+    },
+    {
+      "name": "RIMP＜0.4（脉冲多普勒）或＞0.55（组织多普勒）检测",
+      "entity_type": "Test",
+      "description": "通过脉冲多普勒或组织多普勒测量右心室心肌做功指数，正常值范围为0.4-0.55。"
+    },
+    {
+      "name": "右心室舒张功能不全",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "E/A＜0.8（组织多普勒）或E/A＞2.1（组织多普勒）检测",
+      "entity_type": "Test",
+      "description": "通过组织多普勒测量右心室舒张早期与舒张末期充盈流速比值，正常值范围为0.8-2.1。"
+    },
+    {
+      "name": "右心室扩张",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "右心室横径＞32mm；长轴＞86mm",
+      "entity_type": "Test",
+      "description": "通过超声心动图测量右心室横径和长轴，正常值范围为≤32mm（横径）和≤86mm（长轴）。"
+    },
+    {
+      "name": "右心室流出道扩张",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "右心室流出道横径＞27mm（舒张末期于肺动脉瓣水平）",
+      "entity_type": "Test",
+      "description": "通过超声心动图测量右心室流出道横径，正常值范围为≤27mm。"
+    },
+    {
+      "name": "去甲肾上腺素",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "急性右心梗死",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性肺栓塞",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "年龄≥65岁",
+      "entity_type": "RiskFactor",
+      "description": "老年人群，尤其是65岁以上。"
+    },
+    {
+      "name": "糖尿病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "慢性肺疾病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "肾功能不全",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "心房颤动",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "肥胖",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "老年AHF",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "BNP",
+      "entity_type": "Test",
+      "description": "检测血液中脑钠肽（BNP）水平，正常值范围因年龄和肾功能而异。在老年患者特别是85岁以上患者中，BNP的cut-off值灰区较宽。"
+    },
+    {
+      "name": "NT-proBNP",
+      "entity_type": "Test",
+      "description": "检测血液中N末端脑钠肽前体（NT-proBNP）水平，正常值范围因年龄和肾功能而异。在老年患者特别是85岁以上患者中，NT-proBNP的cut-off值灰区较宽。"
+    },
+    {
+      "name": "硝酸酯类药",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "非甾体类抗炎药（NSAIDs）",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "维拉帕米",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "地尔硫卓",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "抗生素",
+      "entity_type": "RiskFactor",
+      "description": "长时间使用已不再有指征的药物"
+    },
+    {
+      "name": "中草药",
+      "entity_type": "RiskFactor",
+      "description": "非必要的药物和（或）一些中草药"
+    },
+    {
+      "name": "衰弱",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心率",
+      "entity_type": "Test",
+      "description": "监测患者的心脏跳动频率，是预测住院病死率的独立危险因素。"
+    },
+    {
+      "name": "LVEF",
+      "entity_type": "Test",
+      "description": "左心室射血分数，是预测住院病死率的独立危险因素。"
+    },
+    {
+      "name": "NYHA分级",
+      "entity_type": "Test",
+      "description": "纽约心脏协会（NYHA）功能分类，用于评估患者的心脏疾病严重程度和生活质量影响。"
+    },
+    {
+      "name": "pH值",
+      "entity_type": "Test",
+      "description": "血液酸碱度测量，是预测住院病死率的独立危险因素。"
+    },
+    {
+      "name": "贫血",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "透析/超滤",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "ICU时长",
+      "entity_type": "Test",
+      "description": "重症监护病房（ICU）住院时间，是预测住院病死率的独立危险因素。"
+    },
+    {
+      "name": "妊娠高血压综合征",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "围生期心肌病（PPCM）",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心脏超声",
+      "entity_type": "Test",
+      "description": "用于确诊妊娠期间的心脏疾病，应在入院后24~48小时内完成。"
+    },
+    {
+      "name": "胎心监护",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "淤血表现",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血管扩张剂治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "硝酸酯类+肼苯哒嗪",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "低分子肝素",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "华法林",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "溴隐亭",
+      "entity_type": "Treatment",
+      "description": ""
+    }
+  ],
+  "relationships": [
+    {
+      "source": "急性心力衰竭",
+      "target": "呼吸困难",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "乏力",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "外周水肿",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "血浆利钠肽水平检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺淤血/肺水肿",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "体循环淤血",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "低心排血量和组织器官低灌注",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性呼吸衰竭",
+      "target": "肺淤血/肺水肿",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心源性休克",
+      "target": "低血压",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心源性休克",
+      "target": "四肢皮肤湿冷",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心源性休克",
+      "target": "少尿",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心源性休克",
+      "target": "意识模糊",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心源性休克",
+      "target": "头晕",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心源性休克",
+      "target": "血乳酸升高",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "BNP检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "NT-proBNP检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "心肌肌钙蛋白I/T（cTnI/T）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "高敏心肌肌钙蛋白（hs-cTn）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "可溶性生长刺激表达基因2蛋白（sST2）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺静脉淤血",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "胸腔积液",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "间质性或肺泡性肺水肿",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "心影增大",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺炎",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "气胸",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺部CT扫描",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "超声心动图",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺部超声",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "动脉血气分析检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "全血细胞计数检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "血乳酸检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "尿素氮（BUN）检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "血肌酐（Scr）检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "电解质",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肝功能",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "血糖检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "D二聚体（D-dimer）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "降钙素原（PCT）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "甲状腺功能",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "冠状动脉CT成像或造影",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "急性肾损伤（AKI）",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "半胱氨酸蛋白酶抑制剂C（Cystatin C）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "中性粒细胞明胶酶相关脂质运载蛋白（NGAL）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺淤血",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "组织器官低灌注",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "心源性诱因",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "非心源性诱因",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "血浆利钠肽水平检测",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "心肌肌钙蛋白I/T检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "常规心电图检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "胸部X线检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "超声心动图检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺超声检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "常规实验室检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "sST2检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "PCT检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "D-二聚体检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "T3、T4、TSH检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "冠状动脉造影",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺动脉CT成像",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心肌梗死合并急性心力衰竭",
+      "target": "Killip 分级",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心肌梗死合并急性心力衰竭",
+      "target": "生物阻抗法",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心肌梗死合并急性心力衰竭",
+      "target": "连续多普勒心输出量监测（USCOM）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心肌梗死合并急性心力衰竭",
+      "target": "中心静脉压（CVP）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心肌梗死合并急性心力衰竭",
+      "target": "动脉内血压监测检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心肌梗死合并急性心力衰竭",
+      "target": "肺动脉导管（Swan-Ganz）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性心肌梗死合并急性心力衰竭",
+      "target": "脉搏波指示连续心排量（PiCCO）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "组织器官低灌注表现",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "无创性多功能心电监测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "鼻导管吸氧",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "面罩吸氧",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "无创正压通气",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "持续气道正压",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "双水平气道正压",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "经鼻高流量湿化氧疗",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "气管插管",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性肺水肿",
+      "target": "有创机械通气",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "心源性休克",
+      "target": "VA-ECMO使用",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "心源性休克",
+      "target": "Impella",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "心源性休克",
+      "target": "TandemHeart",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "AMI合并AHF",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "高血压急症所致的AHF",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "快速型心律失常或严重的缓慢型心律失常所致AHF",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "急性心脏机械并发症所致AHF",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "急性肺血栓栓塞合并AHF",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "高血压",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "容量超负荷",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "低血压",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "利尿剂",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "血管扩张剂",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "正性肌力药",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "袢利尿剂",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "袢利尿剂",
+      "target": "呋塞米",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "袢利尿剂",
+      "target": "布美他尼",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "袢利尿剂",
+      "target": "托拉塞米",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "血管加压素受体拮抗剂",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "血管加压素受体拮抗剂",
+      "target": "托伐普坦",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "硝酸酯类",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "硝普钠",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "乌拉地尔",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "重组人脑利钠肽",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "硝酸甘油",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "硝酸异山梨酯",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "急性冠脉综合征伴心衰",
+      "target": "硝酸甘油",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "严重心动过缓（<40次/min）或心动过速（>120次/min）患者",
+      "target": "急性心力衰竭",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "硝酸甘油",
+      "target": "急性左心衰",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "高血压",
+      "target": "急性左心衰",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "硝普钠",
+      "target": "急性左心衰",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "肾功能不全患者",
+      "target": "硝普钠",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "乌拉地尔",
+      "target": "急性心力衰竭",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "重组人脑利钠肽（rh-BNP）",
+      "target": "急性心力衰竭",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "ARNI",
+      "target": "重组人脑利钠肽（rh-BNP）",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "沙库巴曲/缬沙坦",
+      "target": "急性心力衰竭",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "正性肌力药",
+      "target": "急性心力衰竭",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "儿茶酚胺类",
+      "target": "急性心力衰竭",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "多巴胺",
+      "target": "急性心力衰竭",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "低血压等组织灌注不足",
+      "target": "急性心力衰竭",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "β-受体阻滞剂",
+      "relation_type": "TREATED_WITH",
+      "description": "使用多巴酚丁胺时应避免"
+    },
+    {
+      "source": "磷酸二酯酶抑制剂",
+      "target": "急性心力衰竭",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "米力农",
+      "target": "缺血性心肌病",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "深静脉血栓（DVT）",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "肺动脉栓塞",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "HFrEF",
+      "target": "冠状动脉疾病",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "急性左心衰竭",
+      "target": "机械通气",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "慢性阻塞性肺疾病",
+      "target": "茶碱类药物",
+      "relation_type": "TREATED_WITH",
+      "description": "适用于伴有支气管痉挛的AHF患者"
+    },
+    {
+      "source": "急性心肌梗死",
+      "target": "低血压",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "心动过速",
+      "target": "β-受体阻滞剂",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性房颤",
+      "target": "心肌缺血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "急性房颤",
+      "target": "β-受体阻滞剂",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "心肌缺血",
+      "target": "心动过速",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "急性房颤",
+      "target": "心衰相关不良事件",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "血管紧张素-脑啡肽酶抑制剂",
+      "target": "沙库巴曲/缬沙坦",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性左心衰竭",
+      "target": "NT-proBNP",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "伊伐布雷定",
+      "target": "If通道抑制剂",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性左心衰竭",
+      "target": "闪光现象",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "急性左心衰竭",
+      "target": "心动过缓",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "茶碱类药物",
+      "target": "支气管痉挛",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性冠脉综合征",
+      "target": "心肌耗氧量增加",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "AHF",
+      "target": "持续低血压",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "意识障碍",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "心肌缺血",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "心动过速",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "β受体阻滞剂",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "AHF",
+      "target": "沙库巴曲/缬沙坦",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "AHF",
+      "target": "伊伐布雷定",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "慢性阻塞性肺疾病",
+      "target": "支气管痉挛",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "超滤治疗",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "AHF",
+      "target": "利尿剂",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性肾损伤",
+      "target": "少尿",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性肾损伤",
+      "target": "高钾血症",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性肾损伤",
+      "target": "严重酸中毒",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "肾脏替代治疗",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "AHF",
+      "target": "急性肾损伤",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "血管紧张素转化酶抑制剂（ACEI）",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "AHF",
+      "target": "ARNI",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "AHF",
+      "target": "血管紧张素受体拮抗剂（ARB）",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "AHF",
+      "target": "盐皮质激素受体拮抗剂（MRA）",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "AHF",
+      "target": "钠-葡萄糖协同转运蛋白2抑制剂（SGLT2）",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "AHF",
+      "target": "低心排血量",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "组织器官低灌注",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "AHF",
+      "target": "体循环淤血",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "突发明显的对氧依赖",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "脱机失败",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "呼吸机依赖",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "心、肺功能之间的失衡",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "慢性右心衰竭急性加重",
+      "target": "左室功能不全引起的肺动脉高压",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "慢性右心衰竭急性加重",
+      "target": "右室心肌梗死",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "慢性右心衰竭急性加重",
+      "target": "心律失常性右室心肌病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "慢性右心衰竭急性加重",
+      "target": "右心瓣膜病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性压力负荷过重",
+      "target": "急性肺栓塞",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性压力负荷过重",
+      "target": "急性肺动脉高压",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性容量负荷过重",
+      "target": "急性三尖瓣返流",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "右心结构和（或）功能异常",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "心内压增加的客观依据",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "右心室收缩功能不全",
+      "target": "TAPSE＜16mm",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "右心室收缩功能不全",
+      "target": "2DRVFAC＜35%",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "右心室收缩功能不全",
+      "target": "RIMP＜0.4（脉冲多普勒）或＞0.55（组织多普勒）检测",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "右心室舒张功能不全",
+      "target": "E/A＜0.8（组织多普勒）或E/A＞2.1（组织多普勒）检测",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "右心室扩张",
+      "target": "右心室横径＞32mm；长轴＞86mm",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "右心室流出道扩张",
+      "target": "右心室流出道横径＞27mm（舒张末期于肺动脉瓣水平）",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "利尿剂",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "正性肌力药",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "去甲肾上腺素",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性右心梗死",
+      "target": "急性肺栓塞",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "年龄≥65岁",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "高血压",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "糖尿病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "慢性肺疾病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "肾功能不全",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "心房颤动",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性右心衰竭",
+      "target": "肥胖",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "老年AHF",
+      "target": "BNP",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "NT-proBNP",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "硝酸酯类药",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "袢利尿剂",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "非甾体类抗炎药（NSAIDs）",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "维拉帕米",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "地尔硫卓",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "抗生素",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "中草药",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "衰弱",
+      "target": "老年AHF",
+      "relation_type": "CAUSED_BY",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "心率",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "高血压",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "LVEF",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "NYHA分级",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "pH值",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "贫血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "肾功能不全",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "透析/超滤",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "正性肌力药",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "老年AHF",
+      "target": "ICU时长",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "妊娠高血压综合征",
+      "target": "老年AHF",
+      "relation_type": "CAUSED_BY",
+      "description": null
+    },
+    {
+      "source": "围生期心肌病（PPCM）",
+      "target": "老年AHF",
+      "relation_type": "CAUSED_BY",
+      "description": null
+    },
+    {
+      "source": "心脏超声",
+      "target": "妊娠高血压综合征",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "心脏超声",
+      "target": "围生期心肌病（PPCM）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "淤血表现",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "血管扩张剂治疗",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "硝酸酯类+肼苯哒嗪",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "地高辛",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "伊伐布雷定",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "低分子肝素",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "华法林",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性心力衰竭",
+      "target": "溴隐亭",
+      "relation_type": "TREATED_WITH"
+    }
+  ],
+  "metadata": {
+    "extraction_time": "2025-11-16 17:18:54",
+    "entity_count": 268,
+    "relationship_count": 223,
+    "entity_type_counts": {
+      "Disease": 48,
+      "Symptom": 59,
+      "Test": 69,
+      "DifferentialDiagnosis": 2,
+      "RiskFactor": 31,
+      "Treatment": 59
+    }
+  }
+}

@@ -1,0 +1,2337 @@
+{
+  "entities": [
+    {
+      "name": "心房颤动",
+      "entity_type": "Disease",
+      "description": "英文名：atrialfibrillation，简称：房颤"
+    },
+    {
+      "name": "急性房颤",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心悸",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "胸闷不适",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "房颤",
+      "entity_type": "Disease",
+      "description": "英文名：Atrial Fibrillation，缩写：AF"
+    },
+    {
+      "name": "胸闷",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "头晕",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "乏力",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "运动耐量下降",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血栓栓塞",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心力衰竭",
+      "entity_type": "Disease",
+      "description": "英文名：Heart Failure，缩写：HF"
+    },
+    {
+      "name": "心电图",
+      "entity_type": "Test",
+      "description": "常规心电图记录或动态心电图（含心电监测）描记（≥30s），显示窦性P波消失，代之以频率350～600次/min的颤动波（f波），RR间期绝对不等。"
+    },
+    {
+      "name": "预激综合征",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心室颤动",
+      "entity_type": "Disease",
+      "description": "英文名：Ventricular Fibrillation，缩写：VF"
+    },
+    {
+      "name": "心脏瓣膜病",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "心肌病",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "肺淤血/水肿",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "体循环淤血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "甲状腺功能亢进症",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "脑卒中",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "心肌梗死",
+      "entity_type": "RiskFactor",
+      "description": "急性心肌梗死（AMI）"
+    },
+    {
+      "name": "非急性冠状动脉综合征",
+      "entity_type": "RiskFactor",
+      "description": "非急性冠状动脉综合征（ACS）伴或不伴有HF的房颤患者"
+    },
+    {
+      "name": "心力衰竭",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "血浆B型利钠肽检测",
+      "entity_type": "Test",
+      "description": "临床诊断HF的良好生物标记物，疑似HF的房颤患者均应进行检测。BNP或NTproBNP显著增高提示短期与长期死亡风险较高"
+    },
+    {
+      "name": "血浆N末端-B型利钠肽前体检测",
+      "entity_type": "Test",
+      "description": "临床诊断HF的良好生物标记物，疑似HF的房颤患者均应进行检测。BNP或NTproBNP显著增高提示短期与长期死亡风险较高"
+    },
+    {
+      "name": "心肌肌钙蛋白I/T",
+      "entity_type": "Test",
+      "description": "心肌损伤标记物，其升高除对急性心肌梗死（AMI）的诊断有明确意义外，对非急性冠状动脉综合征（ACS）伴或不伴有HF的房颤患者的病死率和预后评估有重要价值"
+    },
+    {
+      "name": "D二聚体",
+      "entity_type": "Test",
+      "description": "对于疑似肺血栓栓塞（低风险）的阴性排除价值较高"
+    },
+    {
+      "name": "动脉血气分析检测",
+      "entity_type": "Test",
+      "description": "呼吸衰竭诊断和分型有重要价值，并提供酸碱平衡失调等关键信息，是判断急诊房颤患者病情严重程度、指导治疗的必要检查之一"
+    },
+    {
+      "name": "乳酸",
+      "entity_type": "Test",
+      "description": "高乳酸血症多提示组织缺氧，且在器官功能障碍早期即可出现，并与急重症的严重程度和不良预后密切相关"
+    },
+    {
+      "name": "电解质",
+      "entity_type": "Test",
+      "description": "电解质紊乱尤其是低钾或高钙血症，既是急性房颤发生的诱因，也是房颤治疗药物选择的参考（此时当谨慎使用洋地黄类药物）"
+    },
+    {
+      "name": "甲状腺功能",
+      "entity_type": "Test",
+      "description": "甲状腺功能亢进症是房颤的常见原因，应常规检测甲状腺功能"
+    },
+    {
+      "name": "超声心动图",
+      "entity_type": "Test",
+      "description": "准确评价心脏形态、结构、运动与功能，并对心房或心室内血栓、以及心包疾病有诊断或提示意义，有益于指导房颤患者的治疗决策和预后评估"
+    },
+    {
+      "name": "经食道超声心动图",
+      "entity_type": "Test",
+      "description": "准确评价心脏形态、结构、运动与功能，并对心房或心室内血栓、以及心包疾病有诊断或提示意义，有益于指导房颤患者的治疗决策和预后评估"
+    },
+    {
+      "name": "胸部X线",
+      "entity_type": "Test",
+      "description": "为HF、肺炎、气胸、胸腔积液、慢性阻塞性肺疾病（COPD）等疾病的诊断与鉴别诊断提供依据"
+    },
+    {
+      "name": "CT扫描",
+      "entity_type": "Test",
+      "description": "全面了解心肺影像学改变，若高度疑似肺血栓栓塞可行肺动脉CT造影"
+    },
+    {
+      "name": "脑CT扫描",
+      "entity_type": "Test",
+      "description": "有助于明确诊断疑似脑卒中的患者"
+    },
+    {
+      "name": "核磁共振（MRI）检查",
+      "entity_type": "Test",
+      "description": "有助明确诊断疑似脑卒中的患者，若条件允许可行MRI检查"
+    },
+    {
+      "name": "全血细胞计数检测",
+      "entity_type": "Test",
+      "description": "部分实验室检查有助于综合评估患者病情与预后"
+    },
+    {
+      "name": "血尿素氮检测",
+      "entity_type": "Test",
+      "description": "部分实验室检查有助于综合评估患者病情与预后"
+    },
+    {
+      "name": "血肌酐检测",
+      "entity_type": "Test",
+      "description": "部分实验室检查有助于综合评估患者病情与预后"
+    },
+    {
+      "name": "肝功能",
+      "entity_type": "Test",
+      "description": "部分实验室检查有助于综合评估患者病情与预后"
+    },
+    {
+      "name": "血糖检测",
+      "entity_type": "Test",
+      "description": "部分实验室检查有助于综合评估患者病情与预后"
+    },
+    {
+      "name": "降钙素原检测",
+      "entity_type": "Test",
+      "description": "怀疑合并急性细菌感染的患者应完善降钙素原检测"
+    },
+    {
+      "name": "窦房结功能受损",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "房室传导阻滞",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血栓栓塞风险评估检测",
+      "entity_type": "Test",
+      "description": "用于评估非瓣膜性房颤（NVAF）患者的血栓栓塞风险，包括CHA2DS2-VASc评分和修正的CHA2DS2VASc-60评分"
+    },
+    {
+      "name": "CHA2DS2-VASc评分",
+      "entity_type": "Test",
+      "description": "用于评估非瓣膜性房颤（NVAF）患者的卒中风险，最高9分。男性≥2分或女性≥3分血栓发生风险较高"
+    },
+    {
+      "name": "ABC卒中风险评分",
+      "entity_type": "Test",
+      "description": "纳入生物标记物cTnI/T、利钠肽以及年龄等临床信息，预测NVAF患者1年和3年脑卒中发生风险的鉴别和校准能力"
+    },
+    {
+      "name": "HAS-BLED评分",
+      "entity_type": "Test",
+      "description": "评估出血风险，包括高血压、肝病、胃肠道出血史、实验室异常、脑出血史、年龄≥65岁、药物或酒精相关因素"
+    },
+    {
+      "name": "HEMORR2HAGES评分",
+      "entity_type": "Test",
+      "description": "评估出血风险，包括高血压、肝病、胃肠道出血史、肾功能不全、贫血、糖皮质激素使用、异常凝血功能、老年患者"
+    },
+    {
+      "name": "ORBIT评分",
+      "entity_type": "Test",
+      "description": "评估出血风险，包括老年患者、肾功能不全、脑血管疾病、高血压、肝病、糖皮质激素使用、异常凝血功能、胃肠道出血史"
+    },
+    {
+      "name": "ATRIA评分",
+      "entity_type": "Test",
+      "description": "评估出血风险，包括年龄≥75岁、肝病、肾功能不全、糖尿病、既往卒中或TIA史"
+    },
+    {
+      "name": "非瓣膜性房颤",
+      "entity_type": "Disease",
+      "description": "英文名：Non-valvular Atrial Fibrillation，缩写：NVAF"
+    },
+    {
+      "name": "CHA2DS2-VASc-60评分",
+      "entity_type": "Test",
+      "description": "评估房颤患者的血栓栓塞风险，包括充血性心力衰竭、高血压、年龄≥75岁、糖尿病、既往卒中或短暂性脑缺血发作（TIA）、血管疾病和性别。"
+    },
+    {
+      "name": "高龄",
+      "entity_type": "RiskFactor",
+      "description": "年龄≥60岁"
+    },
+    {
+      "name": "高血压",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "肝病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "胃肠道出血史",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "肾功能不全",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "贫血",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "糖皮质激素使用",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "异常凝血功能",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "脑血管疾病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "血流动力学不稳定",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "紧急直流电复律",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "静脉应用抗心律失常药物",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "低血容量",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "预激综合征合并房颤快心室率",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "直接电复律",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "异化为室颤",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血流动力学稳定",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "查明急性房颤可能的病因或诱因并积极处理",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "控制心室率",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "复律（节律控制）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "抗凝治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "心室率控制",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "血流动力学状态稳定",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "症状改善",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "β-受体阻滞剂",
+      "entity_type": "Treatment",
+      "description": "改善心室重构的作用"
+    },
+    {
+      "name": "非二氢吡啶类钙通道阻滞剂（地尔硫卓、维拉帕米）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "洋地黄类药",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "胺碘酮",
+      "entity_type": "Treatment",
+      "description": "紧急控制急性房颤的心室率"
+    },
+    {
+      "name": "艾司洛尔",
+      "entity_type": "Treatment",
+      "description": "速效、短效、高选择性的β1-受体阻滞剂"
+    },
+    {
+      "name": "兰地洛尔",
+      "entity_type": "Treatment",
+      "description": "速效、短效、高选择性的β1-受体阻滞剂"
+    },
+    {
+      "name": "洋地黄类药物",
+      "entity_type": "Treatment",
+      "description": "延缓房室结传导来降低心室率"
+    },
+    {
+      "name": "地高辛",
+      "entity_type": "Treatment",
+      "description": "在房颤稳定期心率控制中的作用存在争议，血清浓度≥1.2ng/mL与患者病死率增加有关"
+    },
+    {
+      "name": "甲状腺功能亢进症",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "心动过缓",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "电复律",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "抗心律失常药物（antiarrhythmicdrugs,AAD）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "导管消融",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "同步直流电复律",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "静脉注射伊布利特",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "ST段抬高型AMI",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "低血容量伴低血压",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "经食道超声心动图（TEE）检查",
+      "entity_type": "Test",
+      "description": "通过经食道超声心动图检查，可评估心脏结构和功能，排除心房血栓"
+    },
+    {
+      "name": "肝素治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "低分子肝素治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "心房血栓",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "高龄（≥85岁）",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "冠心病",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "咪达唑仑使用",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "芬太尼使用",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "洋地黄中毒",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "严重低钾血症",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心室率控制效果不好",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "年轻患者",
+      "entity_type": "RiskFactor",
+      "description": "年龄较小"
+    },
+    {
+      "name": "合并心动过速性心肌病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "急性疾病诱发的",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "合并症较少",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "伊布利特",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "维纳卡兰",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "房颤导管消融",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "房室结消融+永久起搏器植入",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "卒中",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "出血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "死亡风险",
+      "entity_type": "RiskFactor",
+      "description": "年龄≥75岁"
+    },
+    {
+      "name": "血栓栓塞事件",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "抗凝药物治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "肝素",
+      "entity_type": "Treatment",
+      "description": "用于急性房颤的抗凝治疗，易于管理，作用直接、快速。"
+    },
+    {
+      "name": "低分子量肝素",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "维生素K拮抗剂（华法林）",
+      "entity_type": "Treatment",
+      "description": "通过抑制凝血因子Ⅱ、Ⅶ、Ⅸ、Ⅹ的活化而起作用，最大疗效需要连续用药4~5天后才能达到。"
+    },
+    {
+      "name": "NOAC（新型口服抗凝药）",
+      "entity_type": "Treatment",
+      "description": "包括达比加群、利伐沙班、阿哌沙班和艾多沙班等，对NVAF患者的抗栓疗效不劣于或优于华法林。"
+    },
+    {
+      "name": "INR监测",
+      "entity_type": "Test",
+      "description": "目标范围一般在2.0~3.0之间（>65岁NVAF患者也可考虑在1.5~2.0之间），TTR应>70%。"
+    },
+    {
+      "name": "TEE检查",
+      "entity_type": "Test",
+      "description": "经食道超声心动图，用于检测左心房和左心耳的血栓情况。"
+    },
+    {
+      "name": "大出血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "颅内出血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "卒中",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "低剂量艾多沙班15mg，每天1次",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "75岁以上",
+      "entity_type": "RiskFactor",
+      "description": "年龄≥75岁"
+    },
+    {
+      "name": "CrCl<60mL/min",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "出血并发症",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "严重慢性肾病（CrCl15~30mL/min）",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "老年患者",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "肾功能受损",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "服药种类多",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "低体重",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "跌倒风险",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "药物相互影响",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "营养状态差",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "消化道出血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "认知功能障碍",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "基础疾病风险高",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "肝素或低分子肝素治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "NOAC",
+      "entity_type": "Treatment",
+      "description": "新型口服抗凝药，英文名：Novel Oral Anticoagulants"
+    },
+    {
+      "name": "感染",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "过度饮酒",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "咖啡因摄入",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "腹泻",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "电解质失衡",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "药物",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "ACS",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Coronary Syndrome"
+    },
+    {
+      "name": "AHF",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Heart Failure"
+    },
+    {
+      "name": "心包填塞",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "COPD急性发作",
+      "entity_type": "RiskFactor",
+      "description": "英文名：Acute Exacerbation of Chronic Obstructive Pulmonary Disease"
+    },
+    {
+      "name": "肺栓塞",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "甲状腺功能亢进症",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "HF",
+      "entity_type": "Disease",
+      "description": "英文名：Heart Failure"
+    },
+    {
+      "name": "糖尿病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "慢性肾病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "缺血性脑卒中",
+      "entity_type": "Disease",
+      "description": "英文名：Ischemic stroke"
+    },
+    {
+      "name": "心肌梗死",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "全身性栓塞",
+      "entity_type": "DifferentialDiagnosis",
+      "description": ""
+    },
+    {
+      "name": "减肥",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "增加运动",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "睡眠呼吸暂停的管理",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "抗凝药物",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "心室率增加",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "静脉洋地黄类药物",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "NDCC",
+      "entity_type": "Treatment",
+      "description": "维拉帕米和地尔硫卓"
+    },
+    {
+      "name": "口服β-受体阻滞剂",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "导管消融术",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "低分子肝素",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "华法林",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "ARNI",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "ACEI/ARB",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "醛固酮受体拮抗剂",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "钠-葡萄糖转运蛋白2抑制剂（SGLT2i）",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "维立西呱",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "急性心力衰竭",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Heart Failure，缩写：AHF"
+    },
+    {
+      "name": "缓慢心室率",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心跳骤停",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "临时起搏",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "房室结消融联合起搏治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "直接口服抗凝药",
+      "entity_type": "Treatment",
+      "description": "英文名：Direct Oral Anticoagulants，缩写：NOAC"
+    },
+    {
+      "name": "慢性阻塞性肺疾病",
+      "entity_type": "Disease",
+      "description": "英文名：Chronic Obstructive Pulmonary Disease，缩写：COPD"
+    },
+    {
+      "name": "急性冠脉综合征 (ACS)",
+      "entity_type": "Disease",
+      "description": "英文名：Acute Coronary Syndrome"
+    },
+    {
+      "name": "经皮冠状动脉介入 (PCI)",
+      "entity_type": "Test",
+      "description": "通过导管技术进行的冠脉血管成形术，用于治疗冠心病等心血管疾病。"
+    },
+    {
+      "name": "口服抗凝药",
+      "entity_type": "Treatment",
+      "description": "包括NOAC（新型口服抗凝剂）和维生素K拮抗剂"
+    },
+    {
+      "name": "双联抗血小板治疗 (DAPT)",
+      "entity_type": "Treatment",
+      "description": "包括一种抗凝药物和一种P2Y12抑制剂。"
+    },
+    {
+      "name": "三联方案",
+      "entity_type": "Treatment",
+      "description": "口服抗凝药+阿司匹林+一种P2Y12拮抗剂"
+    },
+    {
+      "name": "新二联治疗 (NOAC + P2Y12)",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "缺血事件风险增加的患者",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "致命和非致命出血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "主要不良心血管事件 (MACE)",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "心梗",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "支架内血栓形成",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "脑卒中",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "出血性脑卒中",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "NVAF",
+      "entity_type": "Disease",
+      "description": "非瓣膜性房颤（Non-valvular atrial fibrillation）"
+    },
+    {
+      "name": "阵发性房颤",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "持续性房颤",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "永久性房颤",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "瓣膜性房颤",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性缺血性脑卒中",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "静脉溶栓治疗",
+      "entity_type": "Treatment",
+      "description": "药物包括重组组织型纤溶酶原激活剂（rtPA，阿替普酶）、尿激酶和替奈普酶等"
+    },
+    {
+      "name": "血管内机械取栓术",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "抗血小板治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "维生素K拮抗剂",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "INR",
+      "entity_type": "Test",
+      "description": "国际标准化比值（International Normalized Ratio）"
+    },
+    {
+      "name": "PT",
+      "entity_type": "Test",
+      "description": "凝血酶原时间（Prothrombin time）"
+    },
+    {
+      "name": "APTT",
+      "entity_type": "Test",
+      "description": "活化部分凝血活酶时间（Activated Partial Thromboplastin Time）"
+    },
+    {
+      "name": "血小板计数检测",
+      "entity_type": "Test",
+      "description": "检查结果或判断标准：血小板计数。"
+    },
+    {
+      "name": "TT",
+      "entity_type": "Test",
+      "description": "凝血酶时间（Thrombin time）"
+    },
+    {
+      "name": "Xa因子活性测定",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "脑梗死",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "TIA",
+      "entity_type": "Disease",
+      "description": "短暂性脑缺血发作（Transient Ischemic Attack）"
+    },
+    {
+      "name": "出血转化",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "颅外出血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血管性死亡",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "全身性栓塞",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性自发性颅内出血",
+      "entity_type": "Symptom",
+      "description": "包括硬膜外出血、硬膜下出血、蛛网膜下腔出血或脑出血"
+    },
+    {
+      "name": "脑出血",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "口服抗凝药治疗",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "老年综合征",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "衰弱",
+      "entity_type": "RiskFactor",
+      "description": "院外老年房颤患者14%合并衰弱，住院老年房颤患者中，衰弱的发病率达到了35%～80%"
+    },
+    {
+      "name": "认知障碍",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "跌倒",
+      "entity_type": "RiskFactor",
+      "description": "49%发生跌倒"
+    },
+    {
+      "name": "尿失禁",
+      "entity_type": "RiskFactor",
+      "description": "43%有尿失禁"
+    },
+    {
+      "name": "痴呆",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "死亡风险增加",
+      "entity_type": "RiskFactor",
+      "description": "死亡风险增加12%～47%"
+    },
+    {
+      "name": "华法林治疗延迟",
+      "entity_type": "RiskFactor",
+      "description": "华法林治疗延迟与患痴呆症的风险增加了两倍半有关"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "心房颤动",
+      "target": "心悸",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心房颤动",
+      "target": "胸闷不适",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "房颤",
+      "target": "心悸",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "胸闷",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "头晕",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "乏力",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "运动耐量下降",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "血栓栓塞",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "心力衰竭",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": ""
+    },
+    {
+      "source": "急性房颤",
+      "target": "心电图",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "急性房颤",
+      "target": "心脏瓣膜病",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性房颤",
+      "target": "心肌病",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性房颤",
+      "target": "肺淤血/水肿",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性房颤",
+      "target": "体循环淤血",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性房颤",
+      "target": "甲状腺功能亢进症",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性房颤",
+      "target": "脑卒中",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "心肌梗死",
+      "target": "急性房颤",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "非急性冠状动脉综合征",
+      "target": "急性房颤",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "心力衰竭",
+      "target": "急性房颤",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "血浆B型利钠肽检测",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "血浆N末端-B型利钠肽前体检测",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "心肌肌钙蛋白I/T",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "D二聚体",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "动脉血气分析检测",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "乳酸",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "电解质",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "甲状腺功能",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "超声心动图",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "经食道超声心动图",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "胸部X线",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "CT扫描",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "脑CT扫描",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "核磁共振（MRI）检查",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "全血细胞计数检测",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "血尿素氮检测",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "血肌酐检测",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "肝功能",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "血糖检测",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "降钙素原检测",
+      "target": "急性房颤",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "窦房结功能受损",
+      "target": "急性房颤",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "房室传导阻滞",
+      "target": "急性房颤",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "房颤",
+      "target": "血栓栓塞风险评估检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "房颤",
+      "target": "CHA2DS2-VASc评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "房颤",
+      "target": "ABC卒中风险评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "房颤",
+      "target": "HAS-BLED评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "房颤",
+      "target": "HEMORR2HAGES评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "房颤",
+      "target": "ORBIT评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "房颤",
+      "target": "ATRIA评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "HAS-BLED评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "HEMORR2HAGES评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "ATRIA评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "ORBIT评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "CHA2DS2-VASc-60评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "高龄",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "高血压",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "肝病",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "胃肠道出血史",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "肾功能不全",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "贫血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "糖皮质激素使用",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "异常凝血功能",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "非瓣膜性房颤",
+      "target": "脑血管疾病",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "急性房颤",
+      "target": "血流动力学不稳定",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性房颤",
+      "target": "紧急直流电复律",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "静脉应用抗心律失常药物",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "低血容量",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "预激综合征合并房颤快心室率",
+      "target": "直接电复律",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "异化为室颤",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性房颤",
+      "target": "血流动力学稳定",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性房颤",
+      "target": "查明急性房颤可能的病因或诱因并积极处理",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "控制心室率",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "复律（节律控制）",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "抗凝治疗",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "心室率控制",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "心室率控制",
+      "target": "血流动力学状态稳定",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心室率控制",
+      "target": "症状改善",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性房颤",
+      "target": "β-受体阻滞剂",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "非二氢吡啶类钙通道阻滞剂（地尔硫卓、维拉帕米）",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "洋地黄类药",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "胺碘酮",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "心室率控制",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "β-受体阻滞剂",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "艾司洛尔",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "兰地洛尔",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "洋地黄类药物",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "地高辛",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "胺碘酮",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "甲状腺功能亢进症",
+      "target": "心动过缓",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "房颤",
+      "target": "电复律",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "心房血栓",
+      "target": "CHA2DS2-VASc-60评分",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "房颤",
+      "target": "高龄（≥85岁）",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "房颤",
+      "target": "冠心病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "电复律",
+      "target": "咪达唑仑使用",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "电复律",
+      "target": "芬太尼使用",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "洋地黄中毒",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "房颤",
+      "target": "严重低钾血症",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性房颤",
+      "target": "心室率控制效果不好",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "急性房颤",
+      "target": "年轻患者",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "合并心动过速性心肌病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "急性疾病诱发的",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "合并症较少",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "电复律",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "伊布利特",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "维纳卡兰",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "房颤导管消融",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "急性房颤",
+      "target": "房室结消融+永久起搏器植入",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "卒中",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "出血",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "死亡风险",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": "年龄≥75岁"
+    },
+    {
+      "source": "房颤",
+      "target": "血栓栓塞事件",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "CHA2DS2-VASc-60评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "抗凝药物治疗",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "肝素",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "低分子量肝素",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "维生素K拮抗剂（华法林）",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "NOAC（新型口服抗凝药）",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "INR监测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "TEE检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "大出血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "颅内出血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "卒中",
+      "target": "低剂量艾多沙班15mg，每天1次",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "75岁以上",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "CrCl<60mL/min",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "出血并发症",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "严重慢性肾病（CrCl15~30mL/min）",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "老年患者",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "肾功能受损",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "服药种类多",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "低体重",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "跌倒风险",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "药物相互影响",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "营养状态差",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "消化道出血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "认知功能障碍",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "基础疾病风险高",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "肝素或低分子肝素治疗",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "NOAC",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    },
+    {
+      "source": "急性房颤",
+      "target": "感染",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "过度饮酒",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "咖啡因摄入",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "腹泻",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "电解质失衡",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "药物",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "ACS",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "AHF",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "心包填塞",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "COPD急性发作",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "肺栓塞",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "甲状腺功能亢进症",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "高血压",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "HF",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "糖尿病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "慢性肾病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "缺血性脑卒中",
+      "relation_type": "DIFERENTIAL_DIAGNOSIS"
+    },
+    {
+      "source": "急性房颤",
+      "target": "心肌梗死",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "急性房颤",
+      "target": "全身性栓塞",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "减肥",
+      "target": "急性房颤",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "增加运动",
+      "target": "急性房颤",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "睡眠呼吸暂停的管理",
+      "target": "急性房颤",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "抗凝药物",
+      "target": "急性房颤",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "HF",
+      "target": "房颤",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "房颤",
+      "target": "心室率增加",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "HF",
+      "target": "静脉洋地黄类药物",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "缓慢心室率",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "慢性阻塞性肺疾病",
+      "target": "房颤",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "慢性阻塞性肺疾病",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": ""
+    },
+    {
+      "source": "急性冠脉综合征 (ACS)",
+      "target": "经皮冠状动脉介入 (PCI)",
+      "relation_type": "DIAGNOSED_BY"
+    },
+    {
+      "source": "房颤",
+      "target": "口服抗凝药",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "双联抗血小板治疗 (DAPT)",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "三联方案",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "房颤",
+      "target": "新二联治疗 (NOAC + P2Y12)",
+      "relation_type": "TREATED_WITH"
+    },
+    {
+      "source": "缺血事件风险增加的患者",
+      "target": "三联方案",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "致命和非致命出血",
+      "target": "房颤",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "主要不良心血管事件 (MACE)",
+      "target": "房颤",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "大出血",
+      "target": "三联方案",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "心梗",
+      "target": "房颤",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "支架内血栓形成",
+      "target": "房颤",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "脑卒中",
+      "target": "缺血性脑卒中",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "脑卒中",
+      "target": "出血性脑卒中",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "房颤",
+      "target": "缺血性脑卒中",
+      "relation_type": "CAUSED_BY",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "急性缺血性脑卒中",
+      "relation_type": "TREATED_WITH",
+      "description": "静脉溶栓治疗"
+    },
+    {
+      "source": "NVAF",
+      "target": "急性缺血性脑卒中",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "血管内机械取栓术",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "抗血小板治疗",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "口服抗凝药",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "低分子肝素治疗",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "华法林",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "NOAC",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "维生素K拮抗剂",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "INR",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "PT",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "APTT",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "血小板计数检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "TT",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "Xa因子活性测定",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "颅内出血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "脑梗死",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "出血转化",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "颅外出血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "血管性死亡",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "NVAF",
+      "target": "全身性栓塞",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "房颤",
+      "target": "脑出血",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "高龄",
+      "target": "房颤",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": "年龄≥75岁"
+    },
+    {
+      "source": "出血性脑卒中",
+      "target": "急性自发性颅内出血",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "老年综合征",
+      "target": "认知障碍",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "老年综合征",
+      "target": "跌倒",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "老年综合征",
+      "target": "尿失禁",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "痴呆",
+      "target": "认知障碍",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "缺血性脑卒中",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": ""
+    },
+    {
+      "source": "痴呆",
+      "target": "死亡风险增加",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "华法林治疗延迟",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": ""
+    },
+    {
+      "source": "房颤",
+      "target": "抗凝药物",
+      "relation_type": "TREATED_WITH",
+      "description": ""
+    }
+  ],
+  "metadata": {
+    "extraction_time": "2025-11-16 15:46:49",
+    "entity_count": 232,
+    "relationship_count": 212,
+    "entity_type_counts": {
+      "Disease": 36,
+      "Symptom": 39,
+      "Test": 39,
+      "DifferentialDiagnosis": 7,
+      "RiskFactor": 47,
+      "Treatment": 64
+    }
+  }
+}

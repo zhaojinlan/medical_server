@@ -1,0 +1,943 @@
+{
+  "entities": [
+    {
+      "name": "坏死性软组织感染",
+      "entity_type": "Disease",
+      "description": "英文名：Necrotizing soft tissue infections，缩写：NSTIs"
+    },
+    {
+      "name": "高龄（年龄≥60岁）",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "酗酒",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "肥胖",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "糖尿病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "慢性肝病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "慢性肾病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "长期卧床",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "肿胀",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "疼痛",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "红斑",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "发热",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "小水泡或血泡",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "组织缺血性坏死",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "皮肤大片瘀斑",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "张力升高",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "水泡或血泡融合",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "坏死破溃",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "皮下捻发音",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "皮肤发黑或呈暗红色",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "多脏器功能衰竭",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "呼吸急促",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "呼吸困难",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "少尿或无尿",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "黄疸",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "休克",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "急性呼吸窘迫综合征（ARDS）",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "急性肾功能不全",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "创伤弧菌脓毒症",
+      "entity_type": "Pathogen",
+      "description": ""
+    },
+    {
+      "name": "血乳酸升高",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "代谢性酸中毒",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "器官损伤标志物升高",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "血清肌酸激酶（CK）检测",
+      "entity_type": "Test",
+      "description": "检测血清中肌酸激酶水平，正常值：男性38-174 U/L，女性26-140 U/L，升高提示肌肉损伤"
+    },
+    {
+      "name": "白细胞计数升高",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "C反应蛋白（CRP）检测",
+      "entity_type": "Test",
+      "description": "检查结果或判断标准：C反应蛋白（CRP）升高。"
+    },
+    {
+      "name": "降钙素原（PCT）检测",
+      "entity_type": "Test",
+      "description": "检查结果或判断标准：降钙素原（PCT）升高。"
+    },
+    {
+      "name": "血栓调节蛋白（TM）检测",
+      "entity_type": "Test",
+      "description": "对坏死性软组织感染和非坏死的皮肤软组织感染具有较好的区分能力"
+    },
+    {
+      "name": "LRINEC评分",
+      "entity_type": "Test",
+      "description": "评分项目包括C反应蛋白(CRP)、白细胞计数(WBC)、血红蛋白(Hb)、血钠、肌酐、血糖，总分0-13分。≥6分提示高度怀疑坏死性软组织感染"
+    },
+    {
+      "name": "改良LRINEC评分",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "SIARI评分",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "NAS评分",
+      "entity_type": "Test",
+      "description": ""
+    },
+    {
+      "name": "血培养",
+      "entity_type": "Test",
+      "description": "用于病原学检查"
+    },
+    {
+      "name": "组织液培养",
+      "entity_type": "Test",
+      "description": "用于病原学检查"
+    },
+    {
+      "name": "坏死组织培养",
+      "entity_type": "Test",
+      "description": "用于病原学检查"
+    },
+    {
+      "name": "宏基因组学（mNGS）",
+      "entity_type": "Test",
+      "description": "用于病原学检查"
+    },
+    {
+      "name": "MRI检查",
+      "entity_type": "Test",
+      "description": "可表现为增厚筋膜异常信号强度存在非增强部分、深筋膜广泛受累、病变累及三个或以上隔室等"
+    },
+    {
+      "name": "CT检查",
+      "entity_type": "Test",
+      "description": "呈现皮下组织中的气体影、筋膜水肿增厚、软组织间隙内炎性渗出等，增强CT下可表现出强化不均匀或不强化"
+    },
+    {
+      "name": "床旁超声",
+      "entity_type": "Test",
+      "description": "具有诊断坏死性软组织感染的良好的特异度和敏感度"
+    },
+    {
+      "name": "手术探查",
+      "entity_type": "Test",
+      "description": "通过手术直视检查，可判断组织坏死程度，手指试验阳性（手指可轻松分离筋膜）提示NSTIs"
+    },
+    {
+      "name": "CT扫描",
+      "entity_type": "Test",
+      "description": "通过计算机断层扫描检查，可显示软组织水肿、积气、积液、筋膜增厚等特征性表现，有助于诊断NSTIs"
+    },
+    {
+      "name": "组织病理学检查",
+      "entity_type": "Test",
+      "description": "通过组织活检和病理学分析，可观察组织坏死、炎症细胞浸润等表现，提示NSTIs"
+    },
+    {
+      "name": "深静脉血栓形成",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "动脉栓塞",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "隐翅虫皮炎",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "血乳酸检测",
+      "entity_type": "Test",
+      "description": "检测血液中乳酸浓度，正常值<2.0mmol/L，升高（≥2.0mmol/L）提示组织缺氧或代谢异常"
+    },
+    {
+      "name": "碘伏冲洗",
+      "entity_type": "Treatment",
+      "description": "术后使用碘伏清洗创面，预防感染"
+    },
+    {
+      "name": "双氧水冲洗",
+      "entity_type": "Treatment",
+      "description": "术后使用双氧水清洗创面，促进伤口愈合"
+    },
+    {
+      "name": "磺胺嘧啶银乳膏混合莫匹罗星软膏纱布外敷",
+      "entity_type": "Treatment",
+      "description": "用于术后创面的抗菌和保护治疗"
+    },
+    {
+      "name": "高压氧(HBO)治疗",
+      "entity_type": "Treatment",
+      "description": "提高血氧分压及浓度，改善缺氧状态，促进伤口愈合"
+    },
+    {
+      "name": "静脉输注免疫球蛋白（IVIG）",
+      "entity_type": "Treatment",
+      "description": "中和超抗原活性和清除毒力因子，减少促炎反应"
+    },
+    {
+      "name": "CD28拮抗剂AB103",
+      "entity_type": "Treatment",
+      "description": "用于治疗坏死性软组织感染的潜在药物，但应用仍具有不确定性"
+    },
+    {
+      "name": "清热解毒中药",
+      "entity_type": "Treatment",
+      "description": "中医治疗脓毒症的方法之一"
+    },
+    {
+      "name": "活血化瘀法",
+      "entity_type": "Treatment",
+      "description": "中医治疗高热、神昏等症状的方法"
+    },
+    {
+      "name": "扶正固脱法",
+      "entity_type": "Treatment",
+      "description": "中医治疗烦躁不安、面色潮红等症状的方法"
+    },
+    {
+      "name": "眼眶周围NSTIs",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "颈部坏死性筋膜炎(CNF)",
+      "entity_type": "Disease",
+      "description": ""
+    },
+    {
+      "name": "Fournier坏疽",
+      "entity_type": "Disease",
+      "description": "由1883年法国皮肤科医生Jean Alfred Fournie首次描述，是发生于会阴、外生殖器、肛门等部位的一种NSTIs"
+    },
+    {
+      "name": "Meleney协同坏疽",
+      "entity_type": "Disease",
+      "description": "又称手术后进行性协同性坏疽，发病少见，仅限于个案报道。常发于胸、腹手术或胸腹腔引流后"
+    },
+    {
+      "name": "眼部疼痛",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "眼红",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "分泌物增加",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "眼球肿胀突出",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "视力下降",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "眼肌麻痹",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "皮温升高",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "颈部肿胀疼痛",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "吞咽疼痛",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "吞咽困难",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "气道梗阻",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "皮损出现三区",
+      "entity_type": "Symptom",
+      "description": "中心为淡紫红色坏死区，外周为紫红色区，最外围为鲜红色区"
+    },
+    {
+      "name": "既往手术病史",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "慢性疾病",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "海水接触",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "生食海产品",
+      "entity_type": "RiskFactor",
+      "description": ""
+    },
+    {
+      "name": "无菌操作",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "抗菌药物预防性应用",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "床旁隔离",
+      "entity_type": "Treatment",
+      "description": ""
+    },
+    {
+      "name": "血泡",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "瘀斑",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "皮肤发黑",
+      "entity_type": "Symptom",
+      "description": ""
+    },
+    {
+      "name": "'Double-SR'评分",
+      "entity_type": "Test",
+      "description": ""
+    }
+  ],
+  "relationships": [
+    {
+      "source": "坏死性软组织感染",
+      "target": "高龄（年龄≥60岁）",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "酗酒",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "肥胖",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "糖尿病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "慢性肝病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "慢性肾病",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "长期卧床",
+      "relation_type": "HAS_RISK_FACTOR"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "肿胀",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "疼痛",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "红斑",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "发热",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "小水泡或血泡",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "组织缺血性坏死",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "皮肤大片瘀斑",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "张力升高",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "水泡或血泡融合",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "坏死破溃",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "皮下捻发音",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "皮肤发黑或呈暗红色",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "多脏器功能衰竭",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "呼吸急促",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "呼吸困难",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "少尿或无尿",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "黄疸",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "休克",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "急性呼吸窘迫综合征（ARDS）",
+      "target": "创伤弧菌脓毒症",
+      "relation_type": "CAUSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "血乳酸升高",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "代谢性酸中毒",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "器官损伤标志物升高",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "血清肌酸激酶（CK）检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "白细胞计数升高",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "C反应蛋白（CRP）检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "降钙素原（PCT）检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "血栓调节蛋白（TM）检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "LRINEC评分",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "血培养",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "组织液培养",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "坏死组织培养",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "宏基因组学（mNGS）",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "MRI检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "CT检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "床旁超声",
+      "relation_type": "DIAGNOSED_BY",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "手术探查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "CT扫描",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "组织病理学检查",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "深静脉血栓形成",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "动脉栓塞",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "隐翅虫皮炎",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "血乳酸检测",
+      "relation_type": "DIAGNOSED_BY",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "手术探查",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "碘伏冲洗",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "双氧水冲洗",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "磺胺嘧啶银乳膏混合莫匹罗星软膏纱布外敷",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "高压氧(HBO)治疗",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "静脉输注免疫球蛋白（IVIG）",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "CD28拮抗剂AB103",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "清热解毒中药",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "活血化瘀法",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "扶正固脱法",
+      "relation_type": "TREATED_WITH",
+      "description": null
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "眼眶周围NSTIs",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "颈部坏死性筋膜炎(CNF)",
+      "target": "坏死性软组织感染",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": ""
+    },
+    {
+      "source": "Fournier坏疽",
+      "target": "坏死性软组织感染",
+      "relation_type": "HAS_RISK_FACTOR",
+      "description": null
+    },
+    {
+      "source": "Meleney协同坏疽",
+      "target": "坏死性软组织感染",
+      "relation_type": "DIFFERENTIAL_DIAGNOSIS",
+      "description": ""
+    },
+    {
+      "source": "眼眶周围NSTIs",
+      "target": "眼部疼痛",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "眼眶周围NSTIs",
+      "target": "眼红",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "眼眶周围NSTIs",
+      "target": "分泌物增加",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "眼眶周围NSTIs",
+      "target": "眼球肿胀突出",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "眼眶周围NSTIs",
+      "target": "视力下降",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "眼眶周围NSTIs",
+      "target": "眼肌麻痹",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "颈部坏死性筋膜炎(CNF)",
+      "target": "红斑",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "颈部坏死性筋膜炎(CNF)",
+      "target": "皮温升高",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "颈部坏死性筋膜炎(CNF)",
+      "target": "颈部肿胀疼痛",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "颈部坏死性筋膜炎(CNF)",
+      "target": "吞咽疼痛",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "颈部坏死性筋膜炎(CNF)",
+      "target": "吞咽困难",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "颈部坏死性筋膜炎(CNF)",
+      "target": "气道梗阻",
+      "relation_type": "HAS_SYMPTOM",
+      "description": null
+    },
+    {
+      "source": "Fournier坏疽",
+      "target": "皮损出现三区",
+      "relation_type": "HAS_SYMPTOM",
+      "description": ""
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "血泡",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "瘀斑",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "皮肤发黑",
+      "relation_type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "坏死性软组织感染",
+      "target": "'Double-SR'评分",
+      "relation_type": "DIAGNOSED_BY"
+    }
+  ],
+  "metadata": {
+    "extraction_time": "2025-11-15 14:28:11",
+    "entity_count": 91,
+    "relationship_count": 80,
+    "entity_type_counts": {
+      "Disease": 10,
+      "RiskFactor": 11,
+      "Symptom": 37,
+      "Pathogen": 1,
+      "Test": 20,
+      "Treatment": 12
+    }
+  }
+}

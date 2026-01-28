@@ -1,0 +1,6 @@
+authtoken: ODEwNWYzMjktNGQ2My00YzcwLTk2MjktODdlOGE1MjY3ZjU1
+tunnels:
+  zjl-mcp:
+    addr: 8002
+    proto: http
+    region: cn_vip

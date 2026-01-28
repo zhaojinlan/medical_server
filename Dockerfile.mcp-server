@@ -1,0 +1,98 @@
+# ============================================================================
+# MCP服务端 Dockerfile
+# 集成RAG服务（知识图谱管理）+ MCP服务（数据访问工具）
+# 包含Docling、m3e-base等重型模型
+# ============================================================================
+
+FROM python:3.11-slim
+
+# 设置工作目录
+WORKDIR /app
+
+# 设置环境变量
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    DEBIAN_FRONTEND=noninteractive \
+    HF_HOME=/app/.cache/huggingface \
+    HF_ENDPOINT=https://hf-mirror.com \
+    MCP_SERVER_HOST=0.0.0.0 \
+    MCP_SERVER_PORT=8000
+
+# 安装系统依赖
+RUN sed -i 's/deb.debian.org/mirrors.tuna.tsinghua.edu.cn/g' /etc/apt/sources.list.d/debian.sources 2>/dev/null || \
+    sed -i 's/deb.debian.org/mirrors.tuna.tsinghua.edu.cn/g' /etc/apt/sources.list 2>/dev/null || true && \
+    apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    gcc \
+    g++ \
+    git \
+    curl \
+    wget \
+    libgl1 \
+    libglib2.0-0 \
+    libgomp1 \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+# 复制MCP服务端专用依赖
+COPY requirements-mcp-server.txt .
+
+# 安装Python依赖（分阶段安装，优化构建速度）
+RUN pip install --upgrade pip setuptools wheel -i https://pypi.tuna.tsinghua.edu.cn/simple && \
+    # 先安装PyTorch（CPU版本）
+    pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && \
+    # 安装embedding和transformer库
+    pip install -i https://pypi.tuna.tsinghua.edu.cn/simple sentence-transformers transformers && \
+    # 安装其他依赖
+    pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements-mcp-server.txt
+
+# 复制项目文件
+COPY Construct/ ./Construct/
+COPY RAG/ ./RAG/
+COPY MCP/ ./MCP/
+COPY config.py .
+COPY mcp_server_service.py .
+
+# 复制docling模型缓存（如果宿主机有）
+# 注意：这个会通过Docker volume挂载，不需要COPY
+# COPY .cache/huggingface/ /app/.cache/huggingface/
+
+# 创建必要的目录
+RUN mkdir -p \
+    temp_uploads \
+    Knowledges \
+    RAG/DB/uploads \
+    RAG/models \
+    .cache/huggingface \
+    .cache/rapidocr \
+    patient_data
+
+# 预下载模型（避免首次运行时下载）
+# 1. 预下载RapidOCR模型（约40MB）
+RUN python -c "from rapidocr_onnxruntime import RapidOCR; ocr = RapidOCR()" || \
+    python -c "from rapidocr_pytorch import RapidOCR; ocr = RapidOCR()" || \
+    echo "RapidOCR模型将在首次运行时下载"
+
+# 2. 预下载sentence-transformers模型（m3e-base）
+# 注意：如果宿主机已有模型，通过volume挂载会更快
+RUN python -c "from sentence_transformers import SentenceTransformer; \
+    model = SentenceTransformer('moka-ai/m3e-base', cache_folder='/app/.cache/huggingface')" || \
+    echo "m3e-base模型将在首次运行时下载或通过volume挂载"
+
+# 3. 预初始化Docling（如果可能）
+RUN python -c "from docling.document_converter import DocumentConverter; \
+    converter = DocumentConverter()" || \
+    echo "Docling模型将在首次运行时下载或通过volume挂载"
+
+# 暴露端口（REST API + MCP SSE）
+EXPOSE 8000
+
+# 健康检查 - 检查REST API根路径
+HEALTHCHECK --interval=30s --timeout=10s --start-period=120s --retries=3 \
+    CMD wget --no-verbose --tries=1 -O /dev/null http://localhost:8000/ || exit 1
+
+# 启动命令 - 启动REST API服务（知识图谱管理）
+CMD ["python", "mcp_server_service.py"]
+

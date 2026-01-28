@@ -1,0 +1,1486 @@
+================================================================================
+            炎坤医智助——服务端 - 混合部署方案（Docker数据库 + Conda应用）
+================================================================================
+
+项目路径：O:\BiyeCompsition\medical_server
+部署方式：Docker（数据库） + Conda（应用服务）
+更新日期：2024年12月8日
+
+================================================================================
+方案说明
+================================================================================
+
+【部署架构】
+本方案采用混合部署模式：
+- 数据库层：使用Docker容器部署（Neo4j + Redis）
+- 应用层：使用Conda虚拟环境部署（Python应用）
+
+【适用场景】
+✓ 需要在本地开发环境快速部署
+✓ 需要频繁修改代码和调试
+✓ 服务器已有Python环境，不想全部容器化
+✓ 需要灵活切换不同Python版本
+✓ 需要使用GPU加速（避免Docker GPU配置复杂性）
+
+【优势】
+✓ 数据库容器化，易于管理和备份
+✓ 应用代码直接运行，便于开发调试
+✓ GPU支持更简单直接
+✓ 依赖管理更灵活
+✓ 启动速度更快
+
+================================================================================
+一、系统要求
+================================================================================
+
+【硬件要求】
+- CPU：4核心及以上（推荐8核心）
+- 内存：16GB及以上（推荐32GB）
+- 硬盘：50GB可用空间
+- GPU：可选，NVIDIA GPU with CUDA 11.8/12.1（用于加速）
+
+【软件要求】
+- 操作系统：Windows 10/11、Linux、macOS
+- Docker：20.10及以上（仅用于数据库）
+- Anaconda/Miniconda：最新版本
+- Python：3.11（通过Conda安装）
+- Git：用于克隆项目（可选）
+
+【端口占用】
+- 8000：后端REST API服务
+- 8080：前端Web界面（可选）
+- 7474：Neo4j HTTP接口
+- 7687：Neo4j Bolt接口
+- 6379：Redis数据库
+- 5540：RedisInsight管理界面
+
+================================================================================
+二、部署前准备
+================================================================================
+
+【1. 安装Docker（仅用于数据库）】
+
+Windows系统：
+  下载并安装 Docker Desktop for Windows
+  官网：https://www.docker.com/products/docker-desktop
+  
+  安装后启动Docker Desktop
+
+Linux系统：
+  # 安装Docker
+  curl -fsSL https://get.docker.com | sh
+  
+  # 启动Docker服务
+  sudo systemctl start docker
+  sudo systemctl enable docker
+  
+  # 添加当前用户到docker组（避免每次sudo）
+  sudo usermod -aG docker $USER
+  newgrp docker
+
+验证Docker安装：
+  docker --version
+  docker-compose --version
+
+【2. 安装Anaconda/Miniconda】
+
+Windows系统：
+  下载Anaconda：https://www.anaconda.com/download
+  或Miniconda（更轻量）：https://docs.conda.io/en/latest/miniconda.html
+  
+  运行安装程序，按提示完成安装
+  
+  安装后打开 Anaconda Prompt 或 PowerShell
+
+Linux/Mac系统：
+  # 下载Miniconda安装脚本
+  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+  
+  # 运行安装
+  bash Miniconda3-latest-Linux-x86_64.sh
+  
+  # 按提示完成安装，建议添加到PATH
+  
+  # 重新加载shell配置
+  source ~/.bashrc
+
+验证Conda安装：
+  conda --version
+  conda info
+
+【3. 配置Conda镜像源（可选，加速下载）】
+
+  # 添加清华镜像源
+  conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+  conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free
+  conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/r
+  conda config --set show_channel_urls yes
+  
+  # 配置pip镜像源
+  pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
+
+================================================================================
+三、第一步：部署数据库（Docker）
+================================================================================
+
+【1. 准备数据库配置文件】
+
+进入项目目录：
+  cd O:\BiyeCompsition\medical_server
+
+复制环境变量模板：
+  # Windows
+  copy server.env.example .env
+  
+  # Linux/Mac
+  cp server.env.example .env
+
+编辑 .env 文件（数据库相关配置）：
+
+# ============================================================================
+# Neo4j 数据库配置
+# ============================================================================
+NEO4J_URI=bolt://localhost:7687
+NEO4J_USER=neo4j
+NEO4J_PASSWORD=test1234
+
+# Neo4j容器配置
+NEO4J_MEMORY_PAGECACHE=1G
+NEO4J_MEMORY_HEAP_INITIAL=1G
+NEO4J_MEMORY_HEAP_MAX=2G
+NEO4J_HTTP_PORT=7474
+NEO4J_BOLT_PORT=7687
+
+# ============================================================================
+# Redis 配置
+# ============================================================================
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_PASSWORD=
+REDIS_DB=0
+REDIS_EXTERNAL_PORT=6379
+
+# ============================================================================
+# LLM 配置（大语言模型）
+# ============================================================================
+LLM_MODEL=qwen2.5:14b
+LLM_BASE_URL=https://zjlchat.vip.cpolar.cn/v1
+LLM_API_KEY=EMPTY
+
+注意：
+- NEO4J_URI 使用 localhost（因为应用不在容器内）
+- REDIS_HOST 使用 localhost
+
+【2. 启动数据库容器】
+
+使用Docker Compose启动Neo4j和Redis：
+  cd O:\BiyeCompsition\medical_server
+  docker-compose -f docker-compose.server.yml up -d
+
+查看容器状态：
+  docker-compose -f docker-compose.server.yml ps
+
+预期输出：
+  NAME              IMAGE                    STATUS         PORTS
+  mcp-neo4j         neo4j:5.23              Up             0.0.0.0:7474->7474/tcp, 0.0.0.0:7687->7687/tcp
+  mcp-redis         redis:8.2-alpine        Up             0.0.0.0:6379->6379/tcp
+  mcp-redisinsight  redis/redisinsight      Up             0.0.0.0:5540->5540/tcp
+
+【3. 等待数据库初始化】
+
+Neo4j首次启动需要初始化，等待约30-60秒
+
+查看Neo4j日志：
+  docker logs -f mcp-neo4j
+
+看到以下信息表示启动成功：
+  "Started."
+  "Remote interface available at http://localhost:7474/"
+
+按 Ctrl+C 退出日志查看
+
+【4. 验证数据库连接】
+
+验证Neo4j：
+  浏览器访问：http://localhost:7474
+  用户名：neo4j
+  密码：test1234
+  
+  执行测试查询：
+  MATCH (n) RETURN count(n)
+
+验证Redis：
+  浏览器访问：http://localhost:5540
+  添加数据库连接：
+    - Host: localhost
+    - Port: 6379
+    - Name: MCP-Redis
+
+或使用命令行测试：
+  # 测试Redis连接
+  docker exec mcp-redis redis-cli ping
+  # 应返回：PONG
+
+【5. 数据库管理命令】
+
+停止数据库：
+  docker-compose -f docker-compose.server.yml stop
+
+启动数据库：
+  docker-compose -f docker-compose.server.yml start
+
+重启数据库：
+  docker-compose -f docker-compose.server.yml restart
+
+查看日志：
+  docker logs -f mcp-neo4j
+  docker logs -f mcp-redis
+
+删除数据库容器（危险，会删除数据）：
+  docker-compose -f docker-compose.server.yml down -v
+
+================================================================================
+四、第二步：创建Conda环境
+================================================================================
+
+【1. 创建Python 3.11虚拟环境】
+
+打开终端（Windows使用Anaconda Prompt或PowerShell）：
+
+  # 创建名为 medical_server 的环境
+  conda create -n medical_server python=3.11 -y
+
+创建时间约2-5分钟
+
+【2. 激活虚拟环境】
+
+  # 激活环境
+  conda activate medical_server
+
+激活后，命令行提示符前会显示 (medical_server)
+
+【3. 验证Python版本】
+
+  python --version
+  # 应显示：Python 3.11.x
+
+【4. 升级pip和基础工具】
+
+  python -m pip install --upgrade pip setuptools wheel
+
+================================================================================
+五、第三步：安装项目依赖
+================================================================================
+
+【1. 进入项目目录】
+
+  cd O:\BiyeCompsition\medical_server
+
+【2. 安装PyTorch（根据是否有GPU选择）】
+
+方案A：CPU版本（无GPU或仅用于测试）
+  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+
+方案B：GPU版本 - CUDA 12.1（推荐，性能最佳）
+  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+方案C：GPU版本 - CUDA 11.8
+  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+验证PyTorch安装：
+  python -c "import torch; print(f'PyTorch版本: {torch.__version__}')"
+  python -c "import torch; print(f'CUDA可用: {torch.cuda.is_available()}')"
+  python -c "import torch; print(f'CUDA版本: {torch.version.cuda}')" # GPU版本
+
+【3. 安装项目依赖包】
+
+  pip install -r requirements-mcp-server.txt
+
+安装时间约10-20分钟（取决于网络速度）
+
+可能遇到的问题：
+- 如果某些包安装失败，可以单独安装：
+  pip install 包名 -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+【4. 验证关键依赖】
+
+  # 验证FastAPI
+  python -c "import fastapi; print(f'FastAPI版本: {fastapi.__version__}')"
+  
+  # 验证LangChain
+  python -c "import langchain; print(f'LangChain版本: {langchain.__version__}')"
+  
+  # 验证Neo4j驱动
+  python -c "import neo4j; print(f'Neo4j驱动版本: {neo4j.__version__}')"
+  
+  # 验证Redis
+  python -c "import redis; print(f'Redis版本: {redis.__version__}')"
+  
+  # 验证Sentence Transformers
+  python -c "import sentence_transformers; print(f'Sentence Transformers版本: {sentence_transformers.__version__}')"
+
+【5. 创建必要的目录】
+
+  # Windows
+  mkdir Knowledges
+  mkdir RAG\DB\uploads
+  mkdir RAG\models
+  mkdir temp_uploads
+  mkdir .cache\huggingface
+  
+  # Linux/Mac
+  mkdir -p Knowledges
+  mkdir -p RAG/DB/uploads
+  mkdir -p RAG/models
+  mkdir -p temp_uploads
+  mkdir -p .cache/huggingface
+
+================================================================================
+六、第四步：下载和配置模型
+================================================================================
+
+【1. 配置HuggingFace镜像（加速下载）】
+
+  # Windows PowerShell
+  $env:HF_ENDPOINT = "https://hf-mirror.com"
+  
+  # Linux/Mac
+  export HF_ENDPOINT=https://hf-mirror.com
+
+【2. 预下载m3e-base模型（推荐）】
+
+创建下载脚本 download_models.py：
+
+```python
+"""
+模型预下载脚本
+"""
+from sentence_transformers import SentenceTransformer
+from pathlib import Path
+import os
+
+# 设置缓存目录
+cache_dir = Path(__file__).parent / ".cache" / "huggingface"
+cache_dir.mkdir(parents=True, exist_ok=True)
+
+print("=" * 70)
+print("开始下载m3e-base模型")
+print("=" * 70)
+print(f"缓存目录: {cache_dir}")
+print("模型大小约: 400MB")
+print("下载时间取决于网络速度...")
+print()
+
+try:
+    # 下载m3e-base模型
+    model = SentenceTransformer(
+        'moka-ai/m3e-base',
+        cache_folder=str(cache_dir)
+    )
+    print("✓ m3e-base模型下载成功！")
+    
+    # 测试模型
+    test_text = "这是一个测试句子"
+    embedding = model.encode(test_text)
+    print(f"✓ 模型测试成功！向量维度: {len(embedding)}")
+    
+except Exception as e:
+    print(f"✗ 模型下载失败: {e}")
+    print("请检查网络连接或使用代理")
+
+print("=" * 70)
+```
+
+运行下载脚本：
+  python download_models.py
+
+【3. 下载RapidOCR模型（自动）】
+
+RapidOCR模型会在首次运行时自动下载，无需手动操作
+
+【4. 下载Docling模型（自动）】
+
+Docling相关模型会在首次处理文档时自动下载
+
+【5. 验证模型文件】
+
+  # 查看缓存目录
+  # Windows
+  dir .cache\huggingface /s
+  
+  # Linux/Mac
+  ls -lh .cache/huggingface/
+
+应该看到 models--moka-ai--m3e-base 目录
+
+================================================================================
+七、第五步：配置应用环境变量
+================================================================================
+
+【1. 检查.env文件】
+
+确保 .env 文件包含以下配置：
+
+# ============================================================================
+# 服务端口配置
+# ============================================================================
+MCP_SERVER_PORT=8000
+FRONT_SERVER_PORT=8080
+
+# ============================================================================
+# Neo4j 数据库配置（连接Docker容器）
+# ============================================================================
+NEO4J_URI=bolt://localhost:7687
+NEO4J_USER=neo4j
+NEO4J_PASSWORD=test1234
+
+# ============================================================================
+# Redis 配置（连接Docker容器）
+# ============================================================================
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_PASSWORD=
+REDIS_DB=0
+
+# ============================================================================
+# LLM 配置（大语言模型）
+# ============================================================================
+LLM_MODEL=qwen2.5:14b
+LLM_BASE_URL=https://zjlchat.vip.cpolar.cn/v1
+LLM_API_KEY=EMPTY
+LLM_TEMPERATURE=0.1
+LLM_TOP_P=0.8
+LLM_MAX_TOKENS=12000
+
+# ============================================================================
+# 文档处理配置
+# ============================================================================
+CHUNK_SIZE=2000
+CHUNK_OVERLAP=200
+REQUEST_INTERVAL=1
+
+【2. 验证配置文件】
+
+  # 测试配置加载
+  python -c "from dotenv import load_dotenv; import os; load_dotenv(); print('Neo4j URI:', os.getenv('NEO4J_URI')); print('Redis Host:', os.getenv('REDIS_HOST'))"
+
+应该输出：
+  Neo4j URI: bolt://localhost:7687
+  Redis Host: localhost
+
+================================================================================
+八、第六步：启动应用服务
+================================================================================
+
+【1. 测试配置】
+
+运行配置测试脚本：
+  python config.py
+
+应该看到完整的配置信息输出，包括：
+- 项目根目录
+- 路径配置
+- Neo4j配置
+- Redis配置
+- LLM配置
+
+【2. 启动后端服务】
+
+方式A：直接运行（前台运行，可以看到日志）
+  python mcp_server_service.py
+
+方式B：使用uvicorn运行（推荐，更多控制选项）
+  uvicorn mcp_server_service:app --host 0.0.0.0 --port 8000 --reload
+
+参数说明：
+- --host 0.0.0.0：监听所有网络接口
+- --port 8000：指定端口
+- --reload：代码修改后自动重启（开发模式）
+
+方式C：后台运行（Linux/Mac）
+  nohup python mcp_server_service.py > server.log 2>&1 &
+  
+  # 查看日志
+  tail -f server.log
+
+方式D：后台运行（Windows PowerShell）
+  Start-Process python -ArgumentList "mcp_server_service.py" -WindowStyle Hidden
+
+【3. 查看启动日志】
+
+启动成功后应该看到：
+
+  ======================================================================
+  MCP服务器配置信息
+  ======================================================================
+  Neo4j URI: bolt://localhost:7687
+  Neo4j User: neo4j
+  Redis Host: localhost
+  Redis Port: 6379
+  ======================================================================
+  
+  INFO:     Started server process [xxxxx]
+  INFO:     Waiting for application startup.
+  INFO:     Application startup complete.
+  INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+
+【4. 验证服务运行】
+
+打开新的终端窗口，测试API：
+
+  # 测试健康检查
+  curl http://localhost:8000/
+  
+  # Windows PowerShell
+  Invoke-WebRequest -Uri http://localhost:8000/
+
+预期返回：
+  {"message":"知识图谱管理服务运行中","version":"2.0.0"}
+
+【5. 访问API文档】
+
+浏览器访问：http://localhost:8000/docs
+
+应该看到FastAPI自动生成的Swagger文档界面
+
+【6. 测试数据库连接】
+
+在API文档页面测试以下接口：
+- GET /api/knowledge/stats：获取知识图谱统计信息
+- GET /api/health：健康检查
+
+或使用curl：
+  curl http://localhost:8000/api/knowledge/stats
+
+================================================================================
+九、第七步：启动前端服务（可选）
+================================================================================
+
+如果需要Web管理界面：
+
+【1. 安装Node.js】
+
+下载并安装Node.js 18或更高版本：
+  https://nodejs.org/
+
+验证安装：
+  node --version
+  npm --version
+
+【2. 安装前端依赖】
+
+  cd O:\BiyeCompsition\medical_server\front_s
+  npm install
+
+安装时间约5-10分钟
+
+【3. 配置前端环境变量】
+
+创建 .env 文件：
+  # Windows
+  copy env.example .env
+  
+  # Linux/Mac
+  cp env.example .env
+
+编辑 .env：
+  VITE_API_BASE_URL=http://localhost:8000
+
+【4. 启动前端开发服务器】
+
+  npm run dev
+
+前端服务会在 http://localhost:3001 启动
+
+【5. 构建生产版本（可选）】
+
+  npm run build
+
+构建产物在 dist 目录
+
+使用Nginx或其他Web服务器部署
+
+================================================================================
+十、服务管理
+================================================================================
+
+【启动完整服务的步骤】
+
+1. 启动数据库（Docker）
+   cd O:\BiyeCompsition\medical_server
+   docker-compose -f docker-compose.server.yml start
+
+2. 激活Conda环境
+   conda activate medical_server
+
+3. 启动后端服务
+   cd O:\BiyeCompsition\medical_server
+   python mcp_server_service.py
+
+4. 启动前端服务（可选）
+   cd O:\BiyeCompsition\medical_server\front_s
+   npm run dev
+
+【停止服务】
+
+1. 停止后端：Ctrl+C（如果是前台运行）
+
+2. 停止前端：Ctrl+C
+
+3. 停止数据库：
+   docker-compose -f docker-compose.server.yml stop
+
+【重启服务】
+
+1. 重启数据库：
+   docker-compose -f docker-compose.server.yml restart
+
+2. 重启后端：先停止再启动
+
+【查看服务状态】
+
+  # 数据库状态
+  docker-compose -f docker-compose.server.yml ps
+  
+  # 后端进程（Linux/Mac）
+  ps aux | grep mcp_server_service
+  
+  # 后端进程（Windows）
+  tasklist | findstr python
+
+【查看日志】
+
+  # 数据库日志
+  docker logs -f mcp-neo4j
+  docker logs -f mcp-redis
+  
+  # 后端日志（如果使用nohup）
+  tail -f server.log
+
+================================================================================
+十一、创建启动脚本
+================================================================================
+
+【Windows PowerShell启动脚本】
+
+创建文件 start_service.ps1：
+
+```powershell
+# 启动医疗知识图谱管理系统（混合部署）
+
+Write-Host "================================" -ForegroundColor Green
+Write-Host "启动医疗知识图谱管理系统" -ForegroundColor Green
+Write-Host "================================" -ForegroundColor Green
+Write-Host ""
+
+# 1. 检查Docker是否运行
+Write-Host "[1/5] 检查Docker状态..." -ForegroundColor Yellow
+try {
+    docker info | Out-Null
+    Write-Host "✓ Docker运行正常" -ForegroundColor Green
+} catch {
+    Write-Host "✗ Docker未运行，请先启动Docker Desktop" -ForegroundColor Red
+    exit 1
+}
+
+# 2. 启动数据库
+Write-Host ""
+Write-Host "[2/5] 启动数据库服务..." -ForegroundColor Yellow
+docker-compose -f docker-compose.server.yml start
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "首次启动，创建数据库容器..." -ForegroundColor Yellow
+    docker-compose -f docker-compose.server.yml up -d
+    Write-Host "等待数据库初始化（60秒）..." -ForegroundColor Yellow
+    Start-Sleep -Seconds 60
+}
+Write-Host "✓ 数据库服务启动成功" -ForegroundColor Green
+
+# 3. 检查Conda环境
+Write-Host ""
+Write-Host "[3/5] 检查Conda环境..." -ForegroundColor Yellow
+$condaEnvs = conda env list | Select-String "medical_server"
+if (-not $condaEnvs) {
+    Write-Host "✗ Conda环境 medical_server 不存在" -ForegroundColor Red
+    Write-Host "请先运行: conda create -n medical_server python=3.11" -ForegroundColor Yellow
+    exit 1
+}
+Write-Host "✓ Conda环境存在" -ForegroundColor Green
+
+# 4. 激活环境并启动后端
+Write-Host ""
+Write-Host "[4/5] 启动后端服务..." -ForegroundColor Yellow
+Write-Host "请在新窗口中运行以下命令：" -ForegroundColor Cyan
+Write-Host "  conda activate medical_server" -ForegroundColor White
+Write-Host "  python mcp_server_service.py" -ForegroundColor White
+Write-Host ""
+
+# 5. 显示服务信息
+Write-Host "[5/5] 服务信息" -ForegroundColor Yellow
+Write-Host ""
+Write-Host "================================" -ForegroundColor Green
+Write-Host "数据库服务" -ForegroundColor Green
+Write-Host "================================" -ForegroundColor Green
+docker-compose -f docker-compose.server.yml ps
+Write-Host ""
+Write-Host "================================" -ForegroundColor Green
+Write-Host "访问地址" -ForegroundColor Green
+Write-Host "================================" -ForegroundColor Green
+Write-Host "API文档：    http://localhost:8000/docs" -ForegroundColor Cyan
+Write-Host "Neo4j：      http://localhost:7474" -ForegroundColor Cyan
+Write-Host "RedisInsight：http://localhost:5540" -ForegroundColor Cyan
+Write-Host ""
+Write-Host "================================" -ForegroundColor Green
+Write-Host "启动完成！" -ForegroundColor Green
+Write-Host "================================" -ForegroundColor Green
+```
+
+使用方法：
+  .\start_service.ps1
+
+【Linux/Mac启动脚本】
+
+创建文件 start_service.sh：
+
+```bash
+#!/bin/bash
+
+echo "================================"
+echo "启动医疗知识图谱管理系统"
+echo "================================"
+echo ""
+
+# 1. 检查Docker是否运行
+echo "[1/5] 检查Docker状态..."
+if ! docker info > /dev/null 2>&1; then
+    echo "✗ Docker未运行，请先启动Docker"
+    exit 1
+fi
+echo "✓ Docker运行正常"
+
+# 2. 启动数据库
+echo ""
+echo "[2/5] 启动数据库服务..."
+docker-compose -f docker-compose.server.yml start
+if [ $? -ne 0 ]; then
+    echo "首次启动，创建数据库容器..."
+    docker-compose -f docker-compose.server.yml up -d
+    echo "等待数据库初始化（60秒）..."
+    sleep 60
+fi
+echo "✓ 数据库服务启动成功"
+
+# 3. 检查Conda环境
+echo ""
+echo "[3/5] 检查Conda环境..."
+if ! conda env list | grep -q "medical_server"; then
+    echo "✗ Conda环境 medical_server 不存在"
+    echo "请先运行: conda create -n medical_server python=3.11"
+    exit 1
+fi
+echo "✓ Conda环境存在"
+
+# 4. 激活环境并启动后端
+echo ""
+echo "[4/5] 启动后端服务..."
+source $(conda info --base)/etc/profile.d/conda.sh
+conda activate medical_server
+
+# 后台启动
+nohup python mcp_server_service.py > server.log 2>&1 &
+echo "✓ 后端服务已在后台启动"
+echo "  查看日志: tail -f server.log"
+echo "  停止服务: pkill -f mcp_server_service"
+
+# 等待服务启动
+echo "等待服务启动（10秒）..."
+sleep 10
+
+# 5. 显示服务信息
+echo ""
+echo "[5/5] 服务信息"
+echo ""
+echo "================================"
+echo "数据库服务"
+echo "================================"
+docker-compose -f docker-compose.server.yml ps
+echo ""
+echo "================================"
+echo "访问地址"
+echo "================================"
+echo "API文档：    http://localhost:8000/docs"
+echo "Neo4j：      http://localhost:7474"
+echo "RedisInsight：http://localhost:5540"
+echo ""
+echo "================================"
+echo "启动完成！"
+echo "================================"
+```
+
+使用方法：
+  chmod +x start_service.sh
+  ./start_service.sh
+
+【停止脚本 stop_service.sh】
+
+```bash
+#!/bin/bash
+
+echo "================================"
+echo "停止医疗知识图谱管理系统"
+echo "================================"
+
+# 停止后端
+echo "停止后端服务..."
+pkill -f mcp_server_service
+echo "✓ 后端服务已停止"
+
+# 停止数据库
+echo "停止数据库服务..."
+docker-compose -f docker-compose.server.yml stop
+echo "✓ 数据库服务已停止"
+
+echo ""
+echo "================================"
+echo "所有服务已停止"
+echo "================================"
+```
+
+使用方法：
+  chmod +x stop_service.sh
+  ./stop_service.sh
+
+================================================================================
+十二、环境管理
+================================================================================
+
+【Conda环境管理】
+
+查看所有环境：
+  conda env list
+
+激活环境：
+  conda activate medical_server
+
+退出环境：
+  conda deactivate
+
+删除环境：
+  conda env remove -n medical_server
+
+导出环境配置：
+  conda env export > environment.yml
+
+从配置创建环境：
+  conda env create -f environment.yml
+
+更新环境：
+  conda update --all
+
+【依赖包管理】
+
+查看已安装的包：
+  conda list
+  pip list
+
+安装新包：
+  pip install 包名
+
+更新包：
+  pip install --upgrade 包名
+
+卸载包：
+  pip uninstall 包名
+
+导出依赖列表：
+  pip freeze > requirements_freeze.txt
+
+【环境克隆】
+
+克隆现有环境：
+  conda create --name medical_server_backup --clone medical_server
+
+================================================================================
+十三、开发调试
+================================================================================
+
+【1. 使用IDE调试】
+
+VS Code配置（.vscode/launch.json）：
+
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: FastAPI",
+            "type": "python",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": [
+                "mcp_server_service:app",
+                "--reload",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000"
+            ],
+            "jinja": true,
+            "justMyCode": false,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            }
+        }
+    ]
+}
+```
+
+PyCharm配置：
+1. Run -> Edit Configurations
+2. Add New Configuration -> Python
+3. Script path: 选择 mcp_server_service.py
+4. Working directory: 项目根目录
+5. Python interpreter: 选择 medical_server 环境
+
+【2. 热重载开发】
+
+使用uvicorn的--reload选项：
+  uvicorn mcp_server_service:app --reload --host 0.0.0.0 --port 8000
+
+代码修改后会自动重启服务
+
+【3. 日志调试】
+
+在代码中添加日志：
+```python
+import logging
+
+logging.basicConfig(level=logging.DEBUG)
+logger = logging.getLogger(__name__)
+
+logger.debug("调试信息")
+logger.info("普通信息")
+logger.warning("警告信息")
+logger.error("错误信息")
+```
+
+【4. 交互式调试】
+
+使用IPython：
+  pip install ipython
+  ipython
+
+在代码中添加断点：
+```python
+import IPython; IPython.embed()
+```
+
+【5. 性能分析】
+
+使用cProfile：
+  python -m cProfile -o profile.stats mcp_server_service.py
+
+查看结果：
+```python
+import pstats
+p = pstats.Stats('profile.stats')
+p.sort_stats('cumulative').print_stats(20)
+```
+
+================================================================================
+十四、性能优化
+================================================================================
+
+【1. GPU加速配置】
+
+如果有NVIDIA GPU：
+
+验证CUDA：
+  python -c "import torch; print(torch.cuda.is_available())"
+  python -c "import torch; print(torch.cuda.get_device_name(0))"
+
+设置GPU设备：
+  # 在代码中或环境变量
+  import os
+  os.environ['CUDA_VISIBLE_DEVICES'] = '0'  # 使用第一块GPU
+
+【2. 内存优化】
+
+调整Neo4j内存（编辑.env）：
+  # 16GB内存服务器
+  NEO4J_MEMORY_PAGECACHE=2G
+  NEO4J_MEMORY_HEAP_INITIAL=2G
+  NEO4J_MEMORY_HEAP_MAX=4G
+  
+  # 32GB内存服务器
+  NEO4J_MEMORY_PAGECACHE=4G
+  NEO4J_MEMORY_HEAP_INITIAL=4G
+  NEO4J_MEMORY_HEAP_MAX=8G
+
+重启数据库使配置生效：
+  docker-compose -f docker-compose.server.yml restart
+
+【3. 并发优化】
+
+使用uvicorn的workers参数：
+  uvicorn mcp_server_service:app --workers 4 --host 0.0.0.0 --port 8000
+
+workers数量建议：CPU核心数 * 2 + 1
+
+【4. 缓存优化】
+
+确保模型缓存目录正确：
+  # 设置环境变量
+  export HF_HOME=O:\BiyeCompsition\medical_server\.cache\huggingface
+  export TRANSFORMERS_CACHE=O:\BiyeCompsition\medical_server\.cache\huggingface
+
+【5. 数据库连接池】
+
+在config.py中调整连接池大小（如果需要）
+
+================================================================================
+十五、备份与恢复
+================================================================================
+
+【1. 备份数据库】
+
+备份Neo4j：
+  # 创建备份目录
+  mkdir -p O:\BiyeCompsition\backup
+  
+  # 备份数据
+  docker exec mcp-neo4j neo4j-admin database dump neo4j --to-path=/tmp
+  docker cp mcp-neo4j:/tmp/neo4j.dump O:\BiyeCompsition\backup\neo4j_$(date +%Y%m%d).dump
+
+备份Redis：
+  docker exec mcp-redis redis-cli SAVE
+  docker cp mcp-redis:/data/dump.rdb O:\BiyeCompsition\backup\redis_$(date +%Y%m%d).rdb
+
+【2. 恢复数据库】
+
+恢复Neo4j：
+  # 停止Neo4j
+  docker-compose -f docker-compose.server.yml stop neo4j
+  
+  # 复制备份文件
+  docker cp O:\BiyeCompsition\backup\neo4j_20241208.dump mcp-neo4j:/tmp/neo4j.dump
+  
+  # 恢复数据
+  docker exec mcp-neo4j neo4j-admin database load neo4j --from-path=/tmp
+  
+  # 启动Neo4j
+  docker-compose -f docker-compose.server.yml start neo4j
+
+恢复Redis：
+  docker-compose -f docker-compose.server.yml stop redis
+  docker cp O:\BiyeCompsition\backup\redis_20241208.rdb mcp-redis:/data/dump.rdb
+  docker-compose -f docker-compose.server.yml start redis
+
+【3. 备份应用代码】
+
+  # 使用Git
+  git add .
+  git commit -m "备份代码"
+  git push
+  
+  # 或直接压缩
+  tar -czf medical_server_backup_$(date +%Y%m%d).tar.gz \
+    --exclude='.cache' \
+    --exclude='temp_uploads' \
+    --exclude='__pycache__' \
+    O:\BiyeCompsition\medical_server
+
+【4. 备份Conda环境】
+
+  conda env export > environment_backup_$(date +%Y%m%d).yml
+
+【5. 自动备份脚本】
+
+创建 backup.sh：
+
+```bash
+#!/bin/bash
+
+BACKUP_DIR="O:\BiyeCompsition\backup"
+DATE=$(date +%Y%m%d_%H%M%S)
+
+mkdir -p $BACKUP_DIR
+
+echo "开始备份..."
+
+# 备份Neo4j
+echo "备份Neo4j..."
+docker exec mcp-neo4j neo4j-admin database dump neo4j --to-path=/tmp
+docker cp mcp-neo4j:/tmp/neo4j.dump $BACKUP_DIR/neo4j_$DATE.dump
+
+# 备份Redis
+echo "备份Redis..."
+docker exec mcp-redis redis-cli SAVE
+docker cp mcp-redis:/data/dump.rdb $BACKUP_DIR/redis_$DATE.rdb
+
+# 备份Conda环境
+echo "备份Conda环境..."
+conda env export > $BACKUP_DIR/environment_$DATE.yml
+
+echo "备份完成！"
+echo "备份文件保存在: $BACKUP_DIR"
+```
+
+设置定时任务（Linux）：
+  crontab -e
+  # 每天凌晨2点备份
+  0 2 * * * /path/to/backup.sh
+
+================================================================================
+十六、故障排查
+================================================================================
+
+【问题1：Conda环境激活失败】
+
+症状：conda activate 命令不可用
+
+解决方案：
+  # 初始化conda
+  conda init bash  # Linux/Mac
+  conda init powershell  # Windows PowerShell
+  
+  # 重新打开终端
+
+【问题2：无法连接数据库】
+
+症状：应用启动报错 "Failed to connect to Neo4j/Redis"
+
+检查步骤：
+  1. 确认数据库容器运行
+     docker ps | grep neo4j
+     docker ps | grep redis
+  
+  2. 测试端口连通性
+     # Windows
+     Test-NetConnection localhost -Port 7687
+     Test-NetConnection localhost -Port 6379
+     
+     # Linux
+     nc -zv localhost 7687
+     nc -zv localhost 6379
+  
+  3. 检查.env配置
+     确保使用 localhost 而不是容器名
+
+【问题3：模型下载失败】
+
+症状：启动时卡在下载模型
+
+解决方案：
+  1. 配置镜像源
+     export HF_ENDPOINT=https://hf-mirror.com
+  
+  2. 使用代理
+     export HTTP_PROXY=http://proxy:port
+     export HTTPS_PROXY=http://proxy:port
+  
+  3. 手动下载模型
+     运行 download_models.py 脚本
+
+【问题4：端口被占用】
+
+症状：启动失败，提示端口已被使用
+
+解决方案：
+  # 查找占用端口的进程
+  # Windows
+  netstat -ano | findstr "8000"
+  taskkill /PID <进程ID> /F
+  
+  # Linux
+  lsof -i :8000
+  kill -9 <进程ID>
+  
+  # 或修改端口
+  编辑 .env 文件，修改 MCP_SERVER_PORT
+
+【问题5：内存不足】
+
+症状：服务运行缓慢或崩溃
+
+解决方案：
+  1. 减少Neo4j内存配置
+  2. 关闭不必要的应用
+  3. 增加系统swap空间
+  4. 使用CPU版本PyTorch（如果用了GPU版本）
+
+【问题6：CUDA版本不匹配】
+
+症状：GPU不可用或报错
+
+解决方案：
+  # 检查CUDA版本
+  nvidia-smi
+  
+  # 重新安装匹配的PyTorch
+  # 卸载当前版本
+  pip uninstall torch torchvision torchaudio
+  
+  # 安装正确版本
+  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+【问题7：依赖包冲突】
+
+症状：安装依赖时报错
+
+解决方案：
+  # 创建全新环境
+  conda deactivate
+  conda env remove -n medical_server
+  conda create -n medical_server python=3.11 -y
+  conda activate medical_server
+  
+  # 按顺序重新安装
+  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+  pip install -r requirements-mcp-server.txt
+
+================================================================================
+十七、生产环境部署清单
+================================================================================
+
+【部署前检查】
+□ 服务器硬件满足要求
+□ Docker已安装并运行
+□ Anaconda/Miniconda已安装
+□ 已创建medical_server Conda环境
+□ 已安装所有Python依赖
+□ 已下载必要的模型文件
+□ 已配置.env环境变量
+□ 已修改默认密码
+□ 数据库容器正常运行
+□ 网络端口已开放
+
+【部署步骤】
+1. □ 上传项目文件到服务器
+2. □ 安装Docker和Conda
+3. □ 创建Conda环境
+4. □ 安装Python依赖
+5. □ 下载模型文件
+6. □ 配置环境变量
+7. □ 启动数据库容器
+8. □ 启动应用服务
+9. □ 验证所有功能
+10. □ 配置开机自启（可选）
+11. □ 配置监控和日志
+12. □ 配置备份任务
+
+【验证清单】
+□ API服务可访问（http://localhost:8000/docs）
+□ Neo4j可访问（http://localhost:7474）
+□ Redis可访问（http://localhost:5540）
+□ 文档上传功能正常
+□ 知识图谱构建功能正常
+□ RAG检索功能正常
+□ GPU加速正常（如果有GPU）
+□ 日志正常输出
+□ 数据持久化正常
+
+================================================================================
+十八、开机自启配置（可选）
+================================================================================
+
+【Linux系统 - systemd服务】
+
+创建服务文件 /etc/systemd/system/medical-server.service：
+
+```ini
+[Unit]
+Description=Medical Knowledge Graph Server
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=forking
+User=your_username
+WorkingDirectory=/path/to/medical_server
+Environment="PATH=/home/your_username/miniconda3/envs/medical_server/bin:/usr/bin"
+ExecStartPre=/usr/local/bin/docker-compose -f docker-compose.server.yml start
+ExecStart=/home/your_username/miniconda3/envs/medical_server/bin/python mcp_server_service.py
+ExecStop=/usr/bin/pkill -f mcp_server_service
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+```
+
+启用服务：
+  sudo systemctl daemon-reload
+  sudo systemctl enable medical-server
+  sudo systemctl start medical-server
+  
+查看状态：
+  sudo systemctl status medical-server
+
+【Windows系统 - 任务计划程序】
+
+1. 打开任务计划程序
+2. 创建基本任务
+3. 触发器：系统启动时
+4. 操作：启动程序
+   - 程序：powershell.exe
+   - 参数：-File "O:\BiyeCompsition\medical_server\start_service.ps1"
+5. 完成创建
+
+【Windows系统 - NSSM服务管理器】
+
+下载NSSM：https://nssm.cc/download
+
+安装服务：
+  nssm install MedicalServer
+  
+  Path: C:\Users\YourName\miniconda3\envs\medical_server\python.exe
+  Startup directory: O:\BiyeCompsition\medical_server
+  Arguments: mcp_server_service.py
+  
+  点击 Install service
+
+管理服务：
+  nssm start MedicalServer
+  nssm stop MedicalServer
+  nssm restart MedicalServer
+  nssm remove MedicalServer
+
+================================================================================
+十九、监控与日志
+================================================================================
+
+【1. 应用日志】
+
+配置日志输出到文件（在mcp_server_service.py中添加）：
+
+```python
+import logging
+from logging.handlers import RotatingFileHandler
+
+# 配置日志
+log_handler = RotatingFileHandler(
+    'logs/server.log',
+    maxBytes=10*1024*1024,  # 10MB
+    backupCount=5
+)
+log_handler.setFormatter(
+    logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+)
+logging.basicConfig(
+    level=logging.INFO,
+    handlers=[log_handler, logging.StreamHandler()]
+)
+```
+
+【2. 数据库日志】
+
+查看Neo4j日志：
+  docker logs -f mcp-neo4j
+  
+查看Redis日志：
+  docker logs -f mcp-redis
+
+【3. 性能监控】
+
+使用htop监控系统资源：
+  # Linux
+  sudo apt install htop
+  htop
+
+使用nvidia-smi监控GPU：
+  watch -n 1 nvidia-smi
+
+【4. API监控】
+
+使用Prometheus + Grafana（高级）：
+  pip install prometheus-fastapi-instrumentator
+  
+在代码中添加：
+```python
+from prometheus_fastapi_instrumentator import Instrumentator
+
+Instrumentator().instrument(app).expose(app)
+```
+
+【5. 日志分析】
+
+查看最近的错误：
+  grep ERROR logs/server.log | tail -20
+  
+统计API调用次数：
+  grep "GET /api" logs/server.log | wc -l
+
+================================================================================
+二十、常见问题FAQ
+================================================================================
+
+Q1: 为什么选择混合部署而不是全Docker？
+A: 混合部署的优势：
+   - 开发调试更方便，代码修改即时生效
+   - GPU配置更简单，避免Docker GPU驱动问题
+   - 依赖管理更灵活，可以快速测试不同版本
+   - 启动速度更快，不需要构建镜像
+
+Q2: 可以在没有GPU的机器上运行吗？
+A: 可以，安装CPU版本的PyTorch即可：
+   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+   性能会比GPU版本慢，但功能完全正常。
+
+Q3: 如何更新代码？
+A: 直接修改代码文件即可，如果使用--reload模式，服务会自动重启。
+   或者手动重启服务。
+
+Q4: 如何切换不同的LLM模型？
+A: 修改.env文件中的LLM_MODEL、LLM_BASE_URL和LLM_API_KEY，
+   然后重启服务。
+
+Q5: 数据库数据会丢失吗？
+A: 不会，Docker容器使用数据卷持久化，数据保存在宿主机上。
+   即使删除容器，数据卷中的数据仍然保留。
+
+Q6: 如何在多台机器上部署？
+A: 可以将数据库部署在一台服务器上，应用服务部署在另一台，
+   修改.env中的NEO4J_URI和REDIS_HOST为数据库服务器的IP地址。
+
+Q7: 如何限制内存使用？
+A: 调整Neo4j的内存配置（.env文件），
+   Python应用的内存使用主要取决于模型大小和并发请求数。
+
+Q8: 支持Windows、Linux、Mac吗？
+A: 都支持。Windows建议使用PowerShell或Anaconda Prompt，
+   Linux/Mac使用bash终端。
+
+================================================================================
+二十一、技术支持与资源
+================================================================================
+
+【项目文档】
+- README.md：项目说明
+- config.py：配置文件说明
+- API文档：http://localhost:8000/docs
+
+【相关技术文档】
+- Docker：https://docs.docker.com/
+- Conda：https://docs.conda.io/
+- FastAPI：https://fastapi.tiangolo.com/
+- LangChain：https://python.langchain.com/
+- Neo4j：https://neo4j.com/docs/
+- Redis：https://redis.io/docs/
+- PyTorch：https://pytorch.org/docs/
+
+【社区资源】
+- HuggingFace镜像：https://hf-mirror.com
+- PyPI镜像：https://pypi.tuna.tsinghua.edu.cn/simple
+- Conda镜像：https://mirrors.tuna.tsinghua.edu.cn/anaconda/
+
+【问题反馈】
+- 查看日志文件
+- 检查环境配置
+- 搜索相关错误信息
+- 提交Issue到项目仓库
+
+================================================================================
+文档结束
+================================================================================
+
+祝您部署顺利！如有问题，请参考故障排查章节或查看日志文件。
